@@ -15,7 +15,7 @@ defineProps<{
   >
     <!-- HEADER -->
     <div id="header" class="text-start">
-      <h1 class="md:pb-2 text-black pb-4">{{ title }}</h1>
+      <h1 class="md:pb-2 text-black pb-2">{{ title }}</h1>
       <p class="text-gray-600">{{ subtitle }}</p>
     </div>
     <!-- HEADER -->

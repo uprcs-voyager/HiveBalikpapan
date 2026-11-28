@@ -5,8 +5,8 @@ import dropdownButton from '../page_components/buttons/dropdownButton.vue';
 export type JenisDemografiKey = 'jumlah' | 'usia' | 'pendidikan' | 'kelamin' | 'agama'
 
 const jenisMap: Record<string, JenisDemografiKey> = {
-  'Jumlah Penduduk': 'jumlah',
   'Usia Penduduk': 'usia',
+  'Jumlah Penduduk': 'jumlah',
   'Pendidikan Penduduk': 'pendidikan',
   'Gender Penduduk': 'kelamin',
   'Agama Penduduk': 'agama',

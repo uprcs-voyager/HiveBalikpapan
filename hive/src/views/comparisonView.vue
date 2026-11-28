@@ -5,12 +5,13 @@ import UsiaPenduduk from '@/components/statistics_components/UsiaPenduduk.vue'
 import KelaminPenduduk from '@/components/statistics_components/KelaminPenduduk.vue'
 import PendidikanPenduduk from '@/components/statistics_components/PendidikanPenduduk.vue'
 import AgamaPenduduk from '@/components/statistics_components/AgamaPenduduk.vue'
+import pendudukKecamatan from '@/components/statistics_components/pendudukKecamatan.vue'
 import JenisWilayahSelector from '@/components/comparison_components/jenisWilayahSelector.vue';
 import BaseTable, { type TableColumn } from '@/components/page_components/baseTable.vue'
 import Box_whiteBackground from '@/components/page_components/box_whiteBackground.vue';
 
 const Tahun = ['2026', '2025', '2024',]
-const selectedJenis = ref< 'jumlah ' | 'usia' | 'kelamin' | 'pendidikan' | 'agama'>('usia')
+const selectedJenis = ref< 'jumlah' | 'usia' | 'kelamin' | 'pendidikan' | 'agama'>('usia')
 const selectedWilayah = ref('Balikpapan Timur')
 const tahunDataA = ref('2024')
 const tahunDataB = ref('2026')
@@ -77,6 +78,7 @@ const rows = [
           <p class="hidden md:block text-black text-md font-bold text-center pt-4">Kelompok Data A</p>
           <div class="mt-2 flex-1 w-full">
             <UsiaPenduduk v-if="selectedJenis === 'usia'" />
+            <pendudukKecamatan v-else-if="selectedJenis === 'jumlah'"/>
             <KelaminPenduduk v-else-if="selectedJenis === 'kelamin'" />
             <PendidikanPenduduk v-else-if="selectedJenis === 'pendidikan'" />
             <AgamaPenduduk v-else-if="selectedJenis === 'agama'" />
@@ -103,6 +105,7 @@ const rows = [
           <p class="hidden md:block text-black text-md font-bold text-center pt-4">Kelompok Data B</p>
        <div class="mt-2 flex-1 w-full">
             <UsiaPenduduk v-if="selectedJenis === 'usia'" />
+           <pendudukKecamatan v-else-if="selectedJenis === 'jumlah'"/>
             <KelaminPenduduk v-else-if="selectedJenis === 'kelamin'" />
             <PendidikanPenduduk v-else-if="selectedJenis === 'pendidikan'" />
             <AgamaPenduduk v-else-if="selectedJenis === 'agama'" />

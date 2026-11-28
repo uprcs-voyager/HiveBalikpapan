@@ -12,9 +12,11 @@ const props = withDefaults (defineProps<{
     modelValue?: string // Menerima nilai terpilih dari luar (v-model)
     dropdownColor ? : string
     itemColor ? : string
+    variant?: 'solid' | 'outline' // 'solid' untuk Comparison, 'outline' untuk Dataset
 }>(), {
     dropdownColor  : '#0c387d',
-    itemColor : '#ffffff'
+    itemColor : '#ffffff',
+    variant: 'solid'
 }
 )
 const emit = defineEmits<{
@@ -44,7 +46,9 @@ const selectItem = (item : string) => {
 
 <template>
 <div id="ItemSelector" class="relative w-full items-center justify-center">
-      <h1 class="lg:pb-2  text-black text-md font-medium text-center">{{ title }}</h1>
+      <h1 v-if="title" class="lg:pb-2 text-black text-md font-medium text-center">
+  {{ title }}
+</h1>
       <button
         type="button"
         @click="toggleDropdownButton"

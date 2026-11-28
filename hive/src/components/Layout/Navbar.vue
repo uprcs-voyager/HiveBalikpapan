@@ -7,8 +7,8 @@ const links = [
   { name: 'Home', link: '#' },
   { name: 'Statistics', link: '/statistics' },
   { name: 'Comparison', link: '/comparison' },
-  { name: 'Dataset', link: '#' },
-  { name: 'About', link: '#' },
+  { name: 'Dataset', link: '/dataset' },
+  { name: 'About', link: '/about' },
 ]
 
 const isOpen = ref(false)
