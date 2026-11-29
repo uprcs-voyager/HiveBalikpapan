@@ -4,6 +4,15 @@ import dropdownButton from '../page_components/buttons/dropdownButton.vue';
 
 export type JenisDemografiKey = 'jumlah' | 'usia' | 'pendidikan' | 'kelamin' | 'agama'
 
+const props = defineProps<{
+  jenis: JenisDemografiKey
+  wilayah: string
+}>()
+
+
+
+
+
 const jenisMap: Record<string, JenisDemografiKey> = {
   'Usia Penduduk': 'usia',
   'Jumlah Penduduk': 'jumlah',
@@ -16,11 +25,19 @@ const jenisMap: Record<string, JenisDemografiKey> = {
 const Jenis = Object.keys(jenisMap)
 
 // wilayah dropdown
-const Wilayah = ['Balikpapan Utara', 'Balikpapan Timur', 'Mars']
+const Wilayah = [
+  'Seluruh Balikpapan',
+  'Balikpapan Utara',
+  'Balikpapan Selatan',
+  'Balikpapan Tengah',
+  'Balikpapan Barat',
+  'Balikpapan Kota',
+  'Balikpapan Timur',
+]
 
 // yang sedang dipilih 
 const selectedJenisLabel = ref('Usia Penduduk')
-const selectedWilayah = ref('Balikpapan Timur')
+const selectedWilayah = ref(props.wilayah)
 
 const emit = defineEmits<{
   (e: 'update:jenis', value: JenisDemografiKey): void
@@ -49,12 +66,16 @@ watch(selectedWilayah, (wilayahBaru) => {
     </dropdownButton>
 
 
-    <dropdownButton
-    title="Wilayah Data Demografi"
-    :items="Wilayah"
-    v-model="selectedWilayah"
-    >
 
-    </dropdownButton>
+
+      
+    >
+      <dropdownButton
+        title="Wilayah Data Demografi"
+        :items="Wilayah"
+        v-model="selectedWilayah"
+        :class="jenis === 'jumlah' ? 'opacity-50 pointer-events-none select-none' : ''"
+      />
+
     </div>
 </template>

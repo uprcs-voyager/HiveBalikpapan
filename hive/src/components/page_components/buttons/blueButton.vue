@@ -20,7 +20,7 @@ const props = withDefaults (defineProps<{
 
       <button
         type="button"
-        class="md:p-2 px-4 items-center justify-center bg-blue-600 rounded-md p-1 text-white"
+        class="md:p-2 px-4 items-center justify-center bg-blue-600 rounded-md p-1 text-white cursor-pointer"
       >
         <span>{{ title }}</span>
       </button>

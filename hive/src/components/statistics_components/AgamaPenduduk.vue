@@ -4,66 +4,41 @@ import Chart from 'chart.js/auto'
 import pieChart from '../page_components/charts/pieChart.vue'
 import box_whiteBackground from '../page_components/box_whiteBackground.vue'
 
-// STATIC DATA
-const labelAgama = ['Islam', 'Kristen', 'Katolik', 'Buddha', 'Hindu', 'Khonghucu']
-const dataAgama = [84.5, 10.2, 3.4, 1.1, 0.6, 0.2]
+// DYNAMIC DATA
+const props = defineProps<{
+  agamaData: Record<string, number>
+  wilayah: string
+  tahun: string
+}>()
+
 const warnaAgama = ['#10b981', '#0ea5e9', '#f59e0b', '#8b5cf6', '#f43f5e', '#64748b']
 
-// COMPUTED DATA
+const labelAgama = computed(() => Object.keys(props.agamaData))
+
+const totalAgama = computed(() => {
+  return Object.values(props.agamaData).reduce((total, jumlah) => total + jumlah, 0)
+})
+
+const dataAgamaPersen = computed(() => {
+  if (totalAgama.value === 0) return []
+  return Object.values(props.agamaData).map((jumlah) =>
+    Number(((jumlah / totalAgama.value) * 100).toFixed(1))
+  )
+})
+
 const kelompokTerbesar = computed(() => {
-  const maxVal = Math.max(...dataAgama)
-  const maxIndex = dataAgama.indexOf(maxVal)
-  return labelAgama[maxIndex] || '-'
+  if (dataAgamaPersen.value.length === 0) return '-'
+  const maxVal = Math.max(...dataAgamaPersen.value)
+  const maxIndex = dataAgamaPersen.value.indexOf(maxVal)
+  return `${labelAgama.value[maxIndex]} (${maxVal}%)`
 })
 
-// CANVAS AND INSTANCES
-// Variable penampung elemen canvas dan instance dari chart
-const chartCanvas = ref<HTMLCanvasElement | null>(null)
-let chartInstance: Chart | null = null
 
-// ini kodenya jalan pas chart/komponennya tampil di layar
-onMounted(() => {
-  if (!chartCanvas.value) return
-
-  chartInstance = new Chart(chartCanvas.value, {
-    type: 'pie',
-    data: {
-      labels: labelAgama,
-      datasets: [
-        {
-          data: dataAgama,
-          backgroundColor: warnaAgama,
-          borderWidth: 2,
-          borderColor: '#ffffff',
-        },
-      ],
-    },
-    options: {
-      responsive: true,
-      maintainAspectRatio: false,
-      plugins: {
-        legend: { display: false },
-        tooltip: {
-          callbacks: {
-            label: (context) => `${context.label}: ${context.parsed}%`,
-          },
-        },
-      },
-    },
-  })
-})
-
-// Ini kodenya jalan pas usernya pindah ke halaman lain
-onUnmounted(() => {
-  if (chartInstance) {
-    chartInstance.destroy()
-  }
-})
 </script>
 
 <template>
   <box_whiteBackground
-  title="Agama Penduduk Balikpapan (Kecamatan Balikpapan Timur)"
+  :title="`Agama Penduduk (${wilayah} - ${tahun})`"
   subtitle="Persentase Agama Penduduk Balikpapan"
   :footer="`Kelompok Agama dengan jumlah pengikut paling besar adalah: ${kelompokTerbesar}`"
   >
@@ -73,7 +48,7 @@ onUnmounted(() => {
       <!-- PIE CHART -->
       <pieChart
       :agama="labelAgama"
-      :value="dataAgama"
+      :value="dataAgamaPersen"
       :warna="warnaAgama"
       >
 
@@ -95,7 +70,7 @@ onUnmounted(() => {
             <span class="text-black">{{ label }}</span>
 
             <div>
-              <span class="text-black">{{ dataAgama[index] }}%</span>
+              <span class="text-black">{{ dataAgamaPersen[index] }}%</span>
             </div>
           </div>
         </div>

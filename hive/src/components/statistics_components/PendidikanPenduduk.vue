@@ -6,33 +6,45 @@ import barChart_horizontal from '../page_components/charts/barChart_horizontal.v
 type horizontalBarItem = {
   label: string
   value: number
+  unit?: string
 }
 
-// STATICS DATA
-const pendidikanData : horizontalBarItem[] = [
-  { label: 'Tidak/Belum Sekolah', value: 12 },
-  { label: 'TK/PAUD', value: 15 },
-  { label: 'Sekolah Dasar', value: 10 },
-  { label: 'SMP', value: 21 },
-  { label: 'SMA/SMK', value: 30 },
-  { label: 'Pendidikan Tinggi', value: 51 },
-]
+// DYNAMINC DATA
+const props = defineProps<{
+  pendidikanData: Record<string, number>
+  wilayah: string
+  tahun: string
+}>()
+
+const totalPendidikan = computed(() => {
+  return Object.values(props.pendidikanData).reduce((total, jumlah) => total + jumlah, 0)
+})
+
+const pendidikanItems = computed<horizontalBarItem[]>(() => {
+  if (totalPendidikan.value === 0) return []
+
+  return Object.entries(props.pendidikanData).map(([label, jumlah]) => ({
+    label,
+    value: Number(((jumlah / totalPendidikan.value) * 100).toFixed(1)),
+  }))
+})
 
 const kelompokTerbesar = computed(() => {
-  const terbanyak = [...pendidikanData].sort((a, b) => b.value - a.value)[0]
-  return terbanyak ? terbanyak.label : '-'
+  const terbanyak = [...pendidikanItems.value].sort((a, b) => b.value - a.value)[0]
+  return terbanyak ? `${terbanyak.label} (${terbanyak.value}%)` : '-'
 })
 </script>
 
 <template>
   <box_whiteBackground
-  title="Pendidikan Penduduk Balikpapan (Kecamatan Balikpapan Timur)"
-  subtitle="Persentase jenjang pendidikan penduduk Balikpapan"
-  :footer="`Kelompok Jenjang Pendidikan terbesar: ${kelompokTerbesar}`"
+:title="`Jenis Kelamin Penduduk (${wilayah} - ${tahun})`"
+    subtitle="Persentase dan Jumlah Penduduk pria dan perempuan"
+    :footer="`Rasio Penduduk Pria dan Perempuan: ${kelompokTerbesar}`"
   >
 
 <barChart_horizontal
-:items="pendidikanData"
+:items="pendidikanItems"
+      unit="%"
 >
 
 </barChart_horizontal>

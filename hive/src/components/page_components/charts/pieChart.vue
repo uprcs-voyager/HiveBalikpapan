@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import {ref, onMounted, onUnmounted} from 'vue'
+import {ref, onMounted, onUnmounted, watch} from 'vue'
 import Chart from 'chart.js/auto'
 
 // mengambil data dinamis 
@@ -45,6 +45,27 @@ onMounted(() => {
     },
   })
 })
+
+watch(
+  () => [props.agama, props.value, props.warna],
+  () => {
+    if (!chartInstance) return
+
+    chartInstance.data.labels = props.agama
+
+    const dataset = chartInstance.data.datasets[0]
+    if (dataset) {
+      dataset.data = props.value
+      dataset.backgroundColor = props.warna
+    }
+
+    chartInstance.update()
+  },
+  { deep: true }
+)
+
+
+
 // Ini kodenya jalan pas usernya pindah ke halaman lain
 onUnmounted(() => {
   if (chartInstance) {

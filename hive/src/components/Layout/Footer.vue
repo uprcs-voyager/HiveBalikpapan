@@ -64,11 +64,11 @@ import vue_logo from '@/components/icons/logos/vue_logo.svg'
       <!-- Navigation -->
       <div class="flex flex-col gap-2">
         <h1 class="text-lg text-white">Navigate</h1>
-        <a href="" class="text-md text-white cursor-pointer">Home</a>
-        <a href="" class="text-md text-white cursor-pointer">Statistics</a>
-        <a href="" class="text-md text-white cursor-pointer">Compare Statistics</a>
-        <a href="" class="text-md text-white cursor-pointer">Dataset</a>
-        <a href="" class="text-md text-white cursor-pointer">About</a>
+        <RouterLink to="/home" class="text-md text-white hover:underline">Home</RouterLink>
+        <RouterLink to="/statistics" class="text-md text-white hover:underline">Statistics</RouterLink>
+        <RouterLink to="/comparison" class="text-md text-white hover:underline">Compare Statistics</RouterLink>
+        <RouterLink to="/dataset" class="text-md text-white hover:underline">Dataset</RouterLink>
+        <RouterLink to="/about" class="text-md text-white hover:underline">About</RouterLink>
       </div>
     </div>
   </footer>

@@ -4,7 +4,7 @@ import Button from '@/components/buttons/navbarButton.vue'
 import { ref } from 'vue'
 
 const links = [
-  { name: 'Home', link: '#' },
+  { name: 'Home', link: '/home' },
   { name: 'Statistics', link: '/statistics' },
   { name: 'Comparison', link: '/comparison' },
   { name: 'Dataset', link: '/dataset' },
@@ -19,7 +19,7 @@ const toggleMenu = () => {
 
 <template>
   <div
-    class="relative bg-blue-500 text-white py-4 px-6 flex flex-col md:flex-row lg:flex-row justify-between z-50"
+    class="sticky top-0 bg-blue-500 text-white py-4 px-6 flex flex-col md:flex-row lg:flex-row justify-between z-50"
   >
     <div class="flex justify-between">
       <div class="flex">

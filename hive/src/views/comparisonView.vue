@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import {ref} from 'vue'
+import {ref, computed} from 'vue'
 import dropdownButton from '@/components/page_components/buttons/dropdownButton.vue';
 import UsiaPenduduk from '@/components/statistics_components/UsiaPenduduk.vue'
 import KelaminPenduduk from '@/components/statistics_components/KelaminPenduduk.vue'
@@ -9,25 +9,130 @@ import pendudukKecamatan from '@/components/statistics_components/pendudukKecama
 import JenisWilayahSelector from '@/components/comparison_components/jenisWilayahSelector.vue';
 import BaseTable, { type TableColumn } from '@/components/page_components/baseTable.vue'
 import Box_whiteBackground from '@/components/page_components/box_whiteBackground.vue';
+import rawData from '@/data/demografiBalikpapan.json'
 
-const Tahun = ['2026', '2025', '2024',]
+
+
+export type JenisDemografiKey = 'jumlah' | 'usia' | 'pendidikan' | 'kelamin' | 'agama'
+
+const Tahun = ['2026', '2025']
+const kecamatanList = [
+  'Balikpapan Utara',
+  'Balikpapan Selatan',
+  'Balikpapan Tengah',
+  'Balikpapan Barat',
+  'Balikpapan Kota',
+  'Balikpapan Timur',
+]
+
 const selectedJenis = ref< 'jumlah' | 'usia' | 'kelamin' | 'pendidikan' | 'agama'>('usia')
 const selectedWilayah = ref('Balikpapan Timur')
-const tahunDataA = ref('2024')
+const tahunDataA = ref('2025')
 const tahunDataB = ref('2026')
 
-const column: TableColumn[] = [
-  { key: 'kategori', label: 'Kelompok Usia', align: 'left' },
-  { key: 'dataA', label: 'Kelompok Data A (2024)', align: 'center' },
-  { key: 'dataB', label: 'Kelompok Data B (2026)', align: 'center' },
-  { key: 'selisih', label: 'Selisih', align: 'center' },
-]
+// DATA UNTUK TAHUN A DAN B 
+const dataWilayahA = computed(() => {
+  const dataTahun = (rawData.demografi as any)[tahunDataA.value]
+  return dataTahun[selectedWilayah.value]
+})
 
-const rows = [
-  { kategori: '0-14 Tahun', dataA: '65%', dataB: '67%', selisih: '+2%' },
-  { kategori: '15-24 Tahun', dataA: '55%', dataB: '58%', selisih: '+3%' },
-  { kategori: '25-34 Tahun', dataA: '70%', dataB: '72%', selisih: '+2%' },
-]
+const dataWilayahB = computed(() => {
+  const dataTahun = (rawData.demografi as any)[tahunDataB.value]
+  return dataTahun[selectedWilayah.value]
+})
+
+// Data khusus grafik penduduk per kecamatan (saat jenis === 'jumlah')
+const kecamatanItemsA = computed(() => {
+  const dataTahun = (rawData.demografi as any)[tahunDataA.value]
+  return kecamatanList.map((nama) => ({
+    label: nama,
+    value: dataTahun[nama].ringkasan.totalPenduduk,
+  }))
+})
+
+const kecamatanItemsB = computed(() => {
+  const dataTahun = (rawData.demografi as any)[tahunDataB.value]
+  return kecamatanList.map((nama) => ({
+    label: nama,
+    value: dataTahun[nama].ringkasan.totalPenduduk,
+  }))
+})
+
+// Label dinamis untuk judul tabel dan kolom pertama
+const labelKategoriMap: Record<JenisDemografiKey, string> = {
+  usia: 'Kelompok Usia',
+  jumlah: 'Kecamatan',
+  kelamin: 'Jenis Kelamin',
+  pendidikan: 'Jenjang Pendidikan',
+  agama: 'Agama',
+}
+
+const judulTabel = computed(() => {
+  if (selectedJenis.value === 'jumlah') {
+    return 'Rincian Selisih Jumlah Penduduk Balikpapan (Seluruh Kecamatan)'
+  }
+  return `Rincian Selisih ${labelKategoriMap[selectedJenis.value]} (${selectedWilayah.value})`
+})
+
+// Kolom tabel dinamis mengikuti jenis data dan tahun yang dipilih
+const column = computed<TableColumn[]>(() => [
+  { key: 'kategori', label: labelKategoriMap[selectedJenis.value], align: 'left' },
+  { key: 'dataA', label: `Kelompok Data A (${tahunDataA.value})`, align: 'center' },
+  { key: 'dataB', label: `Kelompok Data B (${tahunDataB.value})`, align: 'center' },
+  { key: 'selisih', label: 'Selisih', align: 'center' },
+])
+
+// Baris tabel selisih dinamis
+const rows = computed(() => {
+  // Jika jenisnya 'jumlah', bandingkan total penduduk tiap kecamatan (satuan Jiwa)
+  if (selectedJenis.value === 'jumlah') {
+    const dataTahunA = (rawData.demografi as any)[tahunDataA.value]
+    const dataTahunB = (rawData.demografi as any)[tahunDataB.value]
+
+    return kecamatanList.map((nama) => {
+      const nilaiA = dataTahunA[nama].ringkasan.totalPenduduk
+      const nilaiB = dataTahunB[nama].ringkasan.totalPenduduk
+      const diff = nilaiB - nilaiA
+      const selisihText =
+        diff > 0 ? `+${diff.toLocaleString('id-ID')} Jiwa` : `${diff.toLocaleString('id-ID')} Jiwa`
+
+      return {
+        kategori: nama,
+        dataA: `${nilaiA.toLocaleString('id-ID')} Jiwa`,
+        dataB: `${nilaiB.toLocaleString('id-ID')} Jiwa`,
+        selisih: selisihText,
+      }
+    })
+  }
+
+
+// untuk kategori selain jumlah hitung persentase (%) masing-masing tahun dan selisihnya
+  const keyJson = selectedJenis.value === 'kelamin' ? 'gender' : selectedJenis.value
+  const objekA: Record<string, number> = dataWilayahA.value[keyJson] || {}
+  const objekB: Record<string, number> = dataWilayahB.value[keyJson] || {}
+
+  const totalA = Object.values(objekA).reduce((sum, val) => sum + val, 0)
+  const totalB = Object.values(objekB).reduce((sum, val) => sum + val, 0)
+
+  return Object.keys(objekA).map((kategori) => {
+    const jumlahA = objekA[kategori] ?? 0
+    const jumlahB = objekB[kategori] ?? 0
+
+    const persenA = totalA > 0 ? Number(((jumlahA / totalA) * 100).toFixed(1)) : 0
+    const persenB = totalB > 0 ? Number(((jumlahB / totalB) * 100).toFixed(1)) : 0
+    const diff = Number((persenB - persenA).toFixed(1))
+
+    return {
+      kategori,
+      dataA: `${persenA}%`,
+      dataB: `${persenB}%`,
+      selisih: diff > 0 ? `+${diff}%` : `${diff}%`,
+    }
+  })
+})
+
+
+
 </script>
 
 <template>
@@ -51,7 +156,12 @@ const rows = [
 
        <!-- JENIS & WILAYAH SELECTOR -->
       <section id="JenisWilayahSelector" class="col-span-full bg-white">
-        <JenisWilayahSelector v-model:jenis="selectedJenis" v-model:wilayah="selectedWilayah"></JenisWilayahSelector>
+        <JenisWilayahSelector
+        :jenis="selectedJenis"
+          :wilayah="selectedWilayah"
+          @update:jenis="(val) => (selectedJenis = val)"
+          @update:wilayah="(val) => (selectedWilayah = val)"
+        ></JenisWilayahSelector>
       </section>
       <!-- JENIS & WILAYAH SELECTOR -->
 
@@ -72,16 +182,40 @@ const rows = [
            
             <div class="hidden md:block flex flex-col md:w-80 justify-center items-center">
                  <h1 class="md:hidden  text-black font-bold">Tahun Data Demografi</h1>
-                <dropdownButton :items="Tahun" v-model="tahunDataB"></dropdownButton>
+                <dropdownButton :items="Tahun" v-model="tahunDataA"></dropdownButton>
             </div>
           
           <p class="hidden md:block text-black text-md font-bold text-center pt-4">Kelompok Data A</p>
           <div class="mt-2 flex-1 w-full">
-            <UsiaPenduduk v-if="selectedJenis === 'usia'" />
-            <pendudukKecamatan v-else-if="selectedJenis === 'jumlah'"/>
-            <KelaminPenduduk v-else-if="selectedJenis === 'kelamin'" />
-            <PendidikanPenduduk v-else-if="selectedJenis === 'pendidikan'" />
-            <AgamaPenduduk v-else-if="selectedJenis === 'agama'" />
+            <UsiaPenduduk
+              v-if="selectedJenis === 'usia'"
+              :usia-data="dataWilayahA.usia"
+              :wilayah="selectedWilayah"
+              :tahun="tahunDataA"
+            />
+            <pendudukKecamatan
+              v-else-if="selectedJenis === 'jumlah'"
+              :items="kecamatanItemsA"
+              :tahun="tahunDataA"
+            />
+            <KelaminPenduduk
+              v-else-if="selectedJenis === 'kelamin'"
+              :gender-data="dataWilayahA.gender"
+              :wilayah="selectedWilayah"
+              :tahun="tahunDataA"
+            />
+            <PendidikanPenduduk
+              v-else-if="selectedJenis === 'pendidikan'"
+              :pendidikan-data="dataWilayahA.pendidikan"
+              :wilayah="selectedWilayah"
+              :tahun="tahunDataA"
+            />
+            <AgamaPenduduk
+              v-else-if="selectedJenis === 'agama'"
+              :agama-data="dataWilayahA.agama"
+              :wilayah="selectedWilayah"
+              :tahun="tahunDataA"
+            />
           </div>
         </div>
         <!-- KELOMPOK DATA A -->
@@ -94,21 +228,45 @@ const rows = [
             <h1 class="md:hidden text-start text-black font-bold">Kelompok Data B</h1>
             <p class="text-sm text-start text-black">Tahun Data Demografi</p>
             <div class="md:hidden">
-                <dropdownButton :items="Tahun"></dropdownButton>
+                <dropdownButton :items="Tahun" v-model="tahunDataB"></dropdownButton>
             </div>
            
             <div class="hidden md:block flex flex-col md:w-80 justify-center items-center">
                  <h1 class="md:hidden  text-black font-bold">Tahun Data Demografi</h1>
-                <dropdownButton :items="Tahun"></dropdownButton>
+                <dropdownButton :items="Tahun" v-model="tahunDataB" ></dropdownButton>
             </div>
           
           <p class="hidden md:block text-black text-md font-bold text-center pt-4">Kelompok Data B</p>
        <div class="mt-2 flex-1 w-full">
-            <UsiaPenduduk v-if="selectedJenis === 'usia'" />
-           <pendudukKecamatan v-else-if="selectedJenis === 'jumlah'"/>
-            <KelaminPenduduk v-else-if="selectedJenis === 'kelamin'" />
-            <PendidikanPenduduk v-else-if="selectedJenis === 'pendidikan'" />
-            <AgamaPenduduk v-else-if="selectedJenis === 'agama'" />
+            <UsiaPenduduk
+              v-if="selectedJenis === 'usia'"
+              :usia-data="dataWilayahB.usia"
+              :wilayah="selectedWilayah"
+              :tahun="tahunDataB"
+            />
+            <pendudukKecamatan
+              v-else-if="selectedJenis === 'jumlah'"
+              :items="kecamatanItemsB"
+              :tahun="tahunDataB"
+            />
+            <KelaminPenduduk
+              v-else-if="selectedJenis === 'kelamin'"
+              :gender-data="dataWilayahB.gender"
+              :wilayah="selectedWilayah"
+              :tahun="tahunDataB"
+            />
+            <PendidikanPenduduk
+              v-else-if="selectedJenis === 'pendidikan'"
+              :pendidikan-data="dataWilayahB.pendidikan"
+              :wilayah="selectedWilayah"
+              :tahun="tahunDataB"
+            />
+            <AgamaPenduduk
+              v-else-if="selectedJenis === 'agama'"
+              :agama-data="dataWilayahB.agama"
+              :wilayah="selectedWilayah"
+              :tahun="tahunDataB"
+            />
           </div>
         </div>
         <!-- KELOMPOK DATA B -->
@@ -119,7 +277,7 @@ const rows = [
       class="flex md:flex-row flex-col col-span-full w-full"
       >
       <Box_whiteBackground
-      title="Rincian Selisih Usia Penduduk Balikpapan (Kecamatan Balikpapan Timur)"
+      :title="judulTabel"
       subtitle="Selisih Antara Data Kelompok A Terhadap Data Kelompok B"
       >
 

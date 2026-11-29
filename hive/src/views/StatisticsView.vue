@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import {ref, computed} from 'vue'
 import TahunWilayahSelector from '@/components/statistics_components/header/TahunWilayahSelector.vue'
 // import StatisticsOverview from '@/components/statistics_components/header/StatisticsOverview.vue'
 import statisticOverviewBox from '@/components/page_components/statisticOverviewBox.vue'
@@ -7,6 +8,39 @@ import KelaminPenduduk from '@/components/statistics_components/KelaminPenduduk.
 import PendidikanPenduduk from '@/components/statistics_components/PendidikanPenduduk.vue'
 import AgamaPenduduk from '@/components/statistics_components/AgamaPenduduk.vue'
 import pendudukKecamatan from '@/components/statistics_components/pendudukKecamatan.vue'
+import rawData from '@/data/demografiBalikpapan.json'
+
+const selectedYear = ref('2026')
+const selectedWilayah = ref('Seluruh Balikpapan')
+const kecamatanList = [
+  'Balikpapan Utara',
+  'Balikpapan Selatan',
+  'Balikpapan Tengah',
+  'Balikpapan Barat',
+  'Balikpapan Kota',
+  'Balikpapan Timur',
+]
+
+const currentRingkasan = computed(() => {
+  const dataTahun = (rawData.demografi as any)[selectedYear.value]
+  return dataTahun[selectedWilayah.value].ringkasan
+})
+
+
+const currentWilayahData = computed(() => {
+  const dataTahun = (rawData.demografi as any)[selectedYear.value]
+  return dataTahun[selectedWilayah.value]
+})
+
+// BUAT GRAFIK HORIZONTAL
+const dataPendudukKecamatan = computed(() => {
+  const dataTahun = (rawData.demografi as any)[selectedYear.value]
+  return kecamatanList.map((nama) => ({
+    label: nama,
+    value: dataTahun[nama].ringkasan.totalPenduduk,
+  }))
+})
+
 </script>
 
 <template>
@@ -30,15 +64,18 @@ import pendudukKecamatan from '@/components/statistics_components/pendudukKecama
 
       <!-- TAHUN WILAYAH SELECTOR -->
       <section id="TahunWilayahSelector" class="col-span-full bg-white">
-        <TahunWilayahSelector> </TahunWilayahSelector>
+        <TahunWilayahSelector
+        v-model:selected-year="selectedYear"
+        v-model:selected-wilayah="selectedWilayah"
+        > </TahunWilayahSelector>
       </section>
       <!-- TAHUN WILAYAH SELECTOR -->
 
       <!-- STATISTICS OVERVIEW -->
       <section id="StatisticsOverview1" class="">
         <statisticOverviewBox
-        title="Jumlah total Penduduk",
-        :value= 13821 
+        title="Jumlah total Penduduk"
+        :value= currentRingkasan.totalPenduduk 
         unit="Jiwa"
         >
         </statisticOverviewBox>
@@ -46,8 +83,8 @@ import pendudukKecamatan from '@/components/statistics_components/pendudukKecama
 
       <section id="StatisticsOverview2" class="">
        <statisticOverviewBox
-        title="Kepadatan Penduduk/KM2",
-        :value= 13821 
+        title="Kepadatan Penduduk/KM2"
+        :value= currentRingkasan.kepadatanPenduduk 
         unit="Jiwa"
         >
         </statisticOverviewBox>
@@ -55,8 +92,8 @@ import pendudukKecamatan from '@/components/statistics_components/pendudukKecama
 
       <section id="StatisticsOverview3" class="">
         <statisticOverviewBox
-        title="Luas Area (KM2)",
-        :value= 138212 
+        title="Luas Area (KM2)"
+        :value= currentRingkasan.luasAreaKm2 
         unit="KM"
         >
         </statisticOverviewBox>
@@ -65,7 +102,7 @@ import pendudukKecamatan from '@/components/statistics_components/pendudukKecama
 
       <!-- STATISTICS DETAIL -->
       <h1 class="md:text-start md:text-xl text-center text-blue-600">
-        Menampilkan data: semua jenis demografi
+        Menampilkan data: {{ selectedWilayah }} ({{ selectedYear }})
       </h1>
 
       <!-- DATA USIA DAN DATA JENIS KELAMIN  -->
@@ -76,13 +113,22 @@ import pendudukKecamatan from '@/components/statistics_components/pendudukKecama
         <!-- DATA USIA PENDUDUK  -->
         <!-- tambahin flex-1 buat nambah Jenis kelamin -->
         <div id="usiaPenduduk" class="w-full flex-1">
-          <UsiaPenduduk> </UsiaPenduduk>
+          <UsiaPenduduk
+          :usia-data="currentWilayahData.usia"
+            :wilayah="selectedWilayah"
+            :tahun="selectedYear"
+          > </UsiaPenduduk>
         </div>
         <!-- DATA USIA PENDUDUK -->
 
         <!-- DATA JENIS KELAMIN -->
         <div id="jenisKelamin" class="flex w-full flex-1">
-          <KelaminPenduduk></KelaminPenduduk>
+          <KelaminPenduduk
+          :gender-data="currentWilayahData.gender"
+            :wilayah="selectedWilayah"
+            :tahun="selectedYear"
+            
+          ></KelaminPenduduk>
         </div>
         <!-- DATA JENIS KELAMIN -->
       </section>
@@ -95,11 +141,21 @@ import pendudukKecamatan from '@/components/statistics_components/pendudukKecama
         class="flex md:flex-row flex-col col-span-full gap-4 w-full"
       >
         <div id="pendidikan" class="w-full flex flex-1">
-          <PendidikanPenduduk></PendidikanPenduduk>
+          <PendidikanPenduduk
+            :pendidikan-data="currentWilayahData.pendidikan"
+            :wilayah="selectedWilayah"
+            :tahun="selectedYear"
+
+          ></PendidikanPenduduk>
         </div>
 
         <div id="agama" class="w-full flex flex-1">
-          <AgamaPenduduk></AgamaPenduduk>
+          <AgamaPenduduk
+          :agama-data="currentWilayahData.agama"
+            :wilayah="selectedWilayah"
+            :tahun="selectedYear"
+
+          ></AgamaPenduduk>
         </div>
       </section>
 

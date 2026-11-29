@@ -2,8 +2,18 @@
 import { ref } from 'vue'
 import dropdownButton from '@/components/page_components/buttons/dropdownButton.vue';
 
+defineProps<{
+  selectedYear : string
+  selectedWilayah : string
+}>()
+
+const emit = defineEmits<{
+  (e: 'update:selectedYear', value: string): void
+  (e: 'update:selectedWilayah', value: string): void
+}>()
+
 // year dropdown
-const Years = ['2026', '2025', '2024']
+// const Years = ['2026', '2025']
 // const SelectedYears = ref<number>(2026)
 // const IsOpen = ref<boolean>(false)
 
@@ -17,7 +27,7 @@ const Years = ['2026', '2025', '2024']
 // year dropdown
 
 // year dropdown
-const Wilayah = ['Balikpapan Utara', 'Balikpapan Timur', 'Mars']
+// const Wilayah = ['Balikpapan Utara', 'Balikpapan Timur', 'Mars']
 // const SelectedWilayah = ref<string>('Balikpapan Utara')
 // const IsOpenWilayah = ref<boolean>(false)
 
@@ -29,6 +39,21 @@ const Wilayah = ['Balikpapan Utara', 'Balikpapan Timur', 'Mars']
 //   IsOpenWilayah.value = false
 // }
 // // year dropdown
+
+
+
+// the data 
+const Years = ['2026', '2025']
+
+const Wilayah = [
+  'Seluruh Balikpapan',
+  'Balikpapan Utara',
+  'Balikpapan Selatan',
+  'Balikpapan Tengah',
+  'Balikpapan Barat',
+  'Balikpapan Kota',
+  'Balikpapan Timur',
+]
 </script>
 
 <template>
@@ -38,8 +63,10 @@ const Wilayah = ['Balikpapan Utara', 'Balikpapan Timur', 'Mars']
   >
 
   <dropdownButton 
-  title="Jenis Data Demografi"
+  title="Tahun Data Demografi"
   :items="Years"
+  :model-value="selectedYear"
+  @update:model-value="(val) => emit('update:selectedYear', val)"
   >
 
   </dropdownButton>
@@ -47,6 +74,8 @@ const Wilayah = ['Balikpapan Utara', 'Balikpapan Timur', 'Mars']
   <dropdownButton
   title="Wilayah Data Demografi"
   :items="Wilayah"
+    :model-value="selectedWilayah"
+  @update:model-value="(val) => emit('update:selectedWilayah', val)"
   >
 
   </dropdownButton>

@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import  {ref, computed} from 'vue'
+import { ChevronDown } from 'lucide-vue-next'
 
 
 // export interface dropDownItem {
@@ -52,8 +53,9 @@ const selectItem = (item : string) => {
       <button
         type="button"
         @click="toggleDropdownButton"
-        class="md:p-2 w-full items-center justify-center bg-blue-400 rounded-md p-1 text-white"
+        class="flex gap-2 md:p-2 w-full items-center justify-center bg-blue-400 rounded-md p-1 text-white cursor-pointer"
       >
+      <ChevronDown class="w-4 h-4 shrink-0"/>
         <span>{{ currentLabel }}</span>
       </button>
 

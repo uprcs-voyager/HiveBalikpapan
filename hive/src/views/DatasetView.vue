@@ -7,7 +7,7 @@ import blueButton from '@/components/page_components/buttons/blueButton.vue';
 
 
 
-const tahunList = ['2026', '2025', '2024']
+const tahunList = ['2026', '2025']
 const selectedTahun = ref('2026')
 
 const columns: TableColumn[] = [
@@ -18,6 +18,11 @@ const columns: TableColumn[] = [
   { key: 'tipe', label: 'Jenis File', align: 'center' },
   { key: 'aksi', label: 'Aksi', align: 'center', sortable: true },
 ]
+
+
+// ini buat ngatur modal 
+const activeModal = ref<'confirm-all' | 'thanks' | null>(null)
+const selectedFileName = ref('')
 
 const dummyDatasets = [
   {
@@ -35,6 +40,17 @@ const dummyDatasets = [
     tipe: 'PDF',
   },
 ]
+
+// ini buat tombol yanf ada di tabel
+function handleDownloadSingle(namaFile: string) {
+  selectedFileName.value = namaFile
+  activeModal.value = 'thanks'
+}
+
+// ini buat tombol download semua 
+function confirmDownloadAll() {
+  activeModal.value = 'thanks'
+}
 </script>
 
 
@@ -70,7 +86,7 @@ const dummyDatasets = [
   <!-- Posisi Kiri (Mobile & Desktop) -->
   <blueButton
     title="Download Semua Data"
-    @click="console.log('Download semua tahun:', selectedTahun)"
+    @click="activeModal = 'confirm-all'"
     class=""
   />
 
@@ -89,7 +105,7 @@ const dummyDatasets = [
     <blueButton
       title="Download"
       class="text-xs py-1 px-4"
-      @click="console.log('Download file:', row.namaFile)"
+      @click="handleDownloadSingle(row.namaFile)"
     />
   </template>
 </BaseTable>
@@ -102,5 +118,58 @@ const dummyDatasets = [
 
 
         </main>
+
+
+        <!-- MODUL POPUP -->
+        <div
+      v-if="activeModal !== null"
+      @click.self="activeModal = null"
+      class="fixed inset-0 z-50 flex items-center justify-center bg-black/50 px-4"
+    >
+      <!-- Modal confirm donwload semua data  -->
+      <div
+        v-if="activeModal === 'confirm-all'"
+        class="bg-white rounded-xl shadow-xl max-w-md w-full p-6 flex flex-col gap-4 text-center"
+      >
+        <h2 class="text-lg font-bold text-blue-900">Konfirmasi Download</h2>
+        <p class="text-slate-700 text-sm md:text-base">
+          Apakah anda yakin ingin mendownload semua data?
+        </p>
+        <div class="flex justify-center gap-3 pt-2">
+          <button
+            type="button"
+            @click="activeModal = null"
+            class="px-4 py-2 rounded-md border border-slate-300 text-slate-700 hover:bg-slate-100 cursor-pointer text-sm font-medium"
+          >
+            Batal
+          </button>
+          <blueButton
+            title="Ya, Download"
+            class="text-sm"
+            @click="confirmDownloadAll"
+          />
+        </div>
+      </div>
+
+      <!-- modal buat bilang makasih  -->
+      <div
+        v-else-if="activeModal === 'thanks'"
+        class="bg-white rounded-xl shadow-xl max-w-md w-full p-6 flex flex-col gap-4 text-center"
+      >
+        <h2 class="text-lg font-bold text-blue-600">Berhasil</h2>
+        <p class="text-slate-700 text-sm md:text-base">
+          Terimakasih sudah menggunakan website ini
+        </p>
+        <div class="flex justify-center pt-2">
+          <blueButton
+            title="Tutup"
+            class="text-sm px-6"
+            @click="activeModal = null"
+          />
+        </div>
+      </div>
+    </div>
+
+
     </div>
 </template>

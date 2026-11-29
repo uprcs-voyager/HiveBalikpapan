@@ -6,89 +6,41 @@ import donutChart from '../page_components/charts/donutChart.vue'
 import barChart_vertical from '../page_components/charts/barChart_vertical.vue'
 import Box_whiteBackground from '../page_components/box_whiteBackground.vue'
 
-// STATICS DATA
+// DYNAMI DATA
+const props = defineProps<{
+  genderData: Record<string, number>
+  wilayah: string
+  tahun: string
+}>()
+
 const label = ['Laki-Laki', 'Perempuan']
-const dataKelamin: [number, number] = [18120, 19280]
-// const rasioKelamin = "12:22"
 
-// COMPUUTED PROPERTY
-const totalPenduduk = computed(() => dataKelamin[0] + dataKelamin[1])
-const persentasePria = computed(() => Math.round((dataKelamin[0] / totalPenduduk.value) * 100))
-const persentaseWanita = computed(() => Math.round((dataKelamin[1] / totalPenduduk.value) * 100))
+const dataKelamin = computed<[number, number]>(() => [
+  props.genderData['Laki-laki'] ?? 0,
+  props.genderData['Perempuan'] ?? 0,
+])
+
+const totalPenduduk = computed(() => dataKelamin.value[0] + dataKelamin.value[1])
+
+const persentasePria = computed(() => {
+  if (totalPenduduk.value === 0) return 0
+  return Math.round((dataKelamin.value[0] / totalPenduduk.value) * 100)
+})
+
+const persentaseWanita = computed(() => {
+  if (totalPenduduk.value === 0) return 0
+  return Math.round((dataKelamin.value[1] / totalPenduduk.value) * 100)
+})
+
 const rasioKelamin = computed(() => `${persentasePria.value}:${persentaseWanita.value}`)
-
-// CANVAS DAN INSTANCE
-// const chartCanvas = ref<HTMLCanvasElement | null>(null)
-// let chartInstance: Chart | null = null
-// onMounted(() => {
-//   if (!chartCanvas.value) return
-
-//   chartInstance = new Chart(chartCanvas.value, {
-//     type: 'doughnut',
-//     data: {
-//       labels: label,
-//       datasets: [
-//         {
-//           data: dataKelamin,
-//           backgroundColor: ['#4f46e5', '#d946ef'], // Warna Nila (Pria) & Magenta (Perempuan)
-//           borderWidth: 2,
-//           borderColor: '#ffffff',
-//         },
-//       ],
-//     },
-//     options: {
-//       responsive: true,
-//       maintainAspectRatio: false,
-//       cutout: '65%',
-//       plugins: {
-//         legend: { display: false },
-//         tooltip: {
-//           callbacks: {
-//             label: (context) => ` ${context.label}: ${context.parsed.toLocaleString('id-ID')} jiwa`,
-//           },
-//         },
-//       },
-//     },
-//   })
-// })
-
-// onUnmounted(() => {
-//   if (chartInstance) {
-//     chartInstance.destroy()
-//   }
-// })
-
-// // ================== BAR CHART
-// const barCanvas = ref<HTMLCanvasElement | null>(null)
-// const chartKelamin = {
-//   type: 'bar',
-//   data: {
-//     labels: label,
-//     datasets: [
-//       {
-//         label: 'Jumlah',
-//         data: dataKelamin,
-//         backgroundColor: '#0c387d', // Warna biru navy
-//         borderRadius: 6,
-//       },
-//     ],
-//   },
-//   options: {
-//     responsive: true,
-//     maintainAspectRatio: false,
-//     plugins: {
-//       legend: { display: false },
-//     },
-//   },
-// }
 
 </script>
 
 <template>
   <Box_whiteBackground
-  title="Jenis Kelamin Penduduk Balikpapan (Kecamatan Balikpapan Timur)"
-  subtitle="Persentase dan Jumlah Penduduk pria dan perempuan"
-  :footer="`Rasio Pendudul Pria dan Perempuan: ${rasioKelamin}`"
+:title="`Jenis Kelamin Penduduk (${wilayah} - ${tahun})`"
+    subtitle="Persentase dan Jumlah Penduduk pria dan perempuan"
+    :footer="`Rasio Penduduk Pria dan Perempuan: ${rasioKelamin}`"
   >
 
 
@@ -100,10 +52,9 @@ const rasioKelamin = computed(() => `${persentasePria.value}:${persentaseWanita.
       class="flex md:gap-8 lg:pr-8 lg:gap-8 flex-row items-center gap-4 py-4 h-full"
     >
       <!-- DONUT CHART -->
-      <donutChart 
-      :kelamin = "label"
-      :values="dataKelamin"
-      >
+<donutChart
+        :kelamin="label"
+        :values="dataKelamin"
       </donutChart>
 
 

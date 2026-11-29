@@ -98,7 +98,7 @@ import NavigationCard from '@/components/about_components/feature_card.vue'
 <section class="col-span-full grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-12 md:gap-y-18 px-8 md:px-12 pt-6">
 
       <NavigationCard
-      to="/"
+      to="/home"
       top-title="Melihat Peta Balikpapan dengan overlay data demografi"
       :image-src="home_img"
       overlay-text="pergi ke halaman home"
@@ -106,7 +106,7 @@ import NavigationCard from '@/components/about_components/feature_card.vue'
     />
 
        <NavigationCard
-      to="/"
+      to="/statistics"
       top-title="Melihat Statistik Data Demografi Balikpapan"
       :image-src="statistics_img"
       overlay-text="pergi ke halaman Statistics"
@@ -114,7 +114,7 @@ import NavigationCard from '@/components/about_components/feature_card.vue'
     />
 
           <NavigationCard
-      to="/"
+      to="/comparison"
       top-title="Membandingkan satu jenis data statistik di dua tahun yang berbeda"
       :image-src="comparison_img"
       overlay-text="pergi ke halaman comparison"
@@ -122,7 +122,7 @@ import NavigationCard from '@/components/about_components/feature_card.vue'
     />
 
        <NavigationCard
-      to="/"
+      to="/dataset"
       top-title="Mendownload dataset statistik penduduk Balikpapan"
       :image-src="dataset_img"
       overlay-text="pergi ke halaman dataset statistik penduduk Balikpapan"

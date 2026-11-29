@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import {ref, onMounted, onUnmounted} from 'vue'
+import {ref, onMounted, onUnmounted, watch} from 'vue'
 import Chart from 'chart.js/auto'
 
 // menerima data dinamis
@@ -42,6 +42,21 @@ onMounted(() => {
     },
   })
 })
+
+watch(
+  () => [props.kelamin, props.values],
+  () => {
+    if (!chartInstance) return
+
+    chartInstance.data.labels = props.kelamin
+    const dataset = chartInstance.data.datasets[0]
+    if (dataset) {
+      dataset.data = props.values
+    }
+    chartInstance.update()
+  },
+  { deep: true }
+)
 
 onUnmounted(() => {
   if (chartInstance) {

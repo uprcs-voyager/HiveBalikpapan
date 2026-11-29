@@ -1,0 +1,560 @@
+{
+  "demografi": {
+    "2026": {
+      "Seluruh Balikpapan": {
+        "ringkasan": {
+          "luasAreaKm2": 503.3,
+          "totalPenduduk": 770047,
+          "kepadatanPenduduk": 1530,
+          "kecamatanTertinggi": "Kecamatan Balikpapan Utara",
+          "kecamatanTerendah": "Kecamatan Balikpapan Timur"
+        },
+        "usia": {
+          "0-14 Tahun": 165760,
+          "15-24 Tahun": 157510,
+          "25-44 Tahun": 215540,
+          "45-64 Tahun": 157430,
+          "65+ Tahun": 73807
+        },
+        "pendidikan": {
+          "Tidak/Belum Sekolah": 84500,
+          "SD/Sederajat": 125760,
+          "SMP/Sederajat": 125807,
+          "SMA/Sederajat": 215420,
+          "Diploma (D1-D3)": 70930,
+          "Sarjana/Pascasarjana (S1-S3)": 147630
+        },
+        "gender": {
+          "Laki-laki": 382494,
+          "Perempuan": 387553
+        },
+        "agama": {
+          "Islam": 429287,
+          "Kristen": 145747,
+          "Katolik": 82558,
+          "Buddha": 62677,
+          "Hindu": 45465,
+          "Konghucu": 4313
+        }
+      },
+      "Balikpapan Utara": {
+        "ringkasan": {
+          "luasAreaKm2": 132.17,
+          "totalPenduduk": 215420,
+          "kepadatanPenduduk": 1630
+        },
+        "usia": {
+          "0-14 Tahun": 48000,
+          "15-24 Tahun": 38000,
+          "25-44 Tahun": 75420,
+          "45-64 Tahun": 41000,
+          "65+ Tahun": 13000
+        },
+        "pendidikan": {
+          "Tidak/Belum Sekolah": 25000,
+          "SD/Sederajat": 34000,
+          "SMP/Sederajat": 32000,
+          "SMA/Sederajat": 81420,
+          "Diploma (D1-D3)": 11000,
+          "Sarjana/Pascasarjana (S1-S3)": 32000
+        },
+        "gender": {
+          "Laki-laki": 109864,
+          "Perempuan": 105556
+        },
+        "agama": {
+          "Islam": 187415,
+          "Kristen": 18311,
+          "Katolik": 6463,
+          "Buddha": 2154,
+          "Hindu": 862,
+          "Konghucu": 215
+        }
+      },
+      "Balikpapan Selatan": {
+        "ringkasan": {
+          "luasAreaKm2": 37.82,
+          "totalPenduduk": 168510,
+          "kepadatanPenduduk": 4456
+        },
+        "usia": {
+          "0-14 Tahun": 31000,
+          "15-24 Tahun": 56510,
+          "25-44 Tahun": 42000,
+          "45-64 Tahun": 29000,
+          "65+ Tahun": 10000
+        },
+        "pendidikan": {
+          "Tidak/Belum Sekolah": 16000,
+          "SD/Sederajat": 20000,
+          "SMP/Sederajat": 21000,
+          "SMA/Sederajat": 43000,
+          "Diploma (D1-D3)": 14000,
+          "Sarjana/Pascasarjana (S1-S3)": 54510
+        },
+        "gender": {
+          "Laki-laki": 81200,
+          "Perempuan": 87310
+        },
+        "agama": {
+          "Islam": 58000,
+          "Kristen": 76510,
+          "Katolik": 21000,
+          "Buddha": 8000,
+          "Hindu": 4000,
+          "Konghucu": 1000
+        }
+      },
+      "Balikpapan Tengah": {
+        "ringkasan": {
+          "luasAreaKm2": 11.07,
+          "totalPenduduk": 112430,
+          "kepadatanPenduduk": 10156
+        },
+        "usia": {
+          "0-14 Tahun": 19000,
+          "15-24 Tahun": 17000,
+          "25-44 Tahun": 26000,
+          "45-64 Tahun": 38430,
+          "65+ Tahun": 12000
+        },
+        "pendidikan": {
+          "Tidak/Belum Sekolah": 11000,
+          "SD/Sederajat": 14000,
+          "SMP/Sederajat": 15000,
+          "SMA/Sederajat": 24000,
+          "Diploma (D1-D3)": 31430,
+          "Sarjana/Pascasarjana (S1-S3)": 17000
+        },
+        "gender": {
+          "Laki-laki": 54100,
+          "Perempuan": 58330
+        },
+        "agama": {
+          "Islam": 35000,
+          "Kristen": 18000,
+          "Katolik": 12000,
+          "Buddha": 42430,
+          "Hindu": 3500,
+          "Konghucu": 1500
+        }
+      },
+      "Balikpapan Barat": {
+        "ringkasan": {
+          "luasAreaKm2": 179.95,
+          "totalPenduduk": 98760,
+          "kepadatanPenduduk": 549
+        },
+        "usia": {
+          "0-14 Tahun": 34760,
+          "15-24 Tahun": 18000,
+          "25-44 Tahun": 24000,
+          "45-64 Tahun": 16000,
+          "65+ Tahun": 6000
+        },
+        "pendidikan": {
+          "Tidak/Belum Sekolah": 13000,
+          "SD/Sederajat": 31760,
+          "SMP/Sederajat": 18000,
+          "SMA/Sederajat": 24000,
+          "Diploma (D1-D3)": 4000,
+          "Sarjana/Pascasarjana (S1-S3)": 8000
+        },
+        "gender": {
+          "Laki-laki": 50368,
+          "Perempuan": 48392
+        },
+        "agama": {
+          "Islam": 89872,
+          "Kristen": 5926,
+          "Katolik": 1975,
+          "Buddha": 593,
+          "Hindu": 296,
+          "Konghucu": 98
+        }
+      },
+      "Balikpapan Kota": {
+        "ringkasan": {
+          "luasAreaKm2": 10.22,
+          "totalPenduduk": 89120,
+          "kepadatanPenduduk": 8720
+        },
+        "usia": {
+          "0-14 Tahun": 17000,
+          "15-24 Tahun": 15000,
+          "25-44 Tahun": 30120,
+          "45-64 Tahun": 19000,
+          "65+ Tahun": 8000
+        },
+        "pendidikan": {
+          "Tidak/Belum Sekolah": 8500,
+          "SD/Sederajat": 11000,
+          "SMP/Sederajat": 12000,
+          "SMA/Sederajat": 22000,
+          "Diploma (D1-D3)": 7000,
+          "Sarjana/Pascasarjana (S1-S3)": 28620
+        },
+        "gender": {
+          "Laki-laki": 43200,
+          "Perempuan": 45920
+        },
+        "agama": {
+          "Islam": 28000,
+          "Kristen": 16000,
+          "Katolik": 35120,
+          "Buddha": 7000,
+          "Hindu": 2000,
+          "Konghucu": 1000
+        }
+      },
+      "Balikpapan Timur": {
+        "ringkasan": {
+          "luasAreaKm2": 132.07,
+          "totalPenduduk": 85807,
+          "kepadatanPenduduk": 650
+        },
+        "usia": {
+          "0-14 Tahun": 16000,
+          "15-24 Tahun": 13000,
+          "25-44 Tahun": 18000,
+          "45-64 Tahun": 14000,
+          "65+ Tahun": 24807
+        },
+        "pendidikan": {
+          "Tidak/Belum Sekolah": 11000,
+          "SD/Sederajat": 15000,
+          "SMP/Sederajat": 27807,
+          "SMA/Sederajat": 21000,
+          "Diploma (D1-D3)": 3500,
+          "Sarjana/Pascasarjana (S1-S3)": 7500
+        },
+        "gender": {
+          "Laki-laki": 43762,
+          "Perempuan": 42045
+        },
+        "agama": {
+          "Islam": 31000,
+          "Kristen": 11000,
+          "Katolik": 6000,
+          "Buddha": 2500,
+          "Hindu": 34807,
+          "Konghucu": 500
+        }
+      }
+    },
+    "2025": {
+      "Seluruh Balikpapan": {
+        "ringkasan": {
+          "luasAreaKm2": 503.3,
+          "totalPenduduk": 753500,
+          "kepadatanPenduduk": 1497,
+          "kecamatanTertinggi": "Kecamatan Balikpapan Utara",
+          "kecamatanTerendah": "Kecamatan Balikpapan Timur"
+        },
+        "usia": {
+          "0-14 Tahun": 162600,
+          "15-24 Tahun": 154200,
+          "25-44 Tahun": 210300,
+          "45-64 Tahun": 154300,
+          "65+ Tahun": 72100
+        },
+        "pendidikan": {
+          "Tidak/Belum Sekolah": 82700,
+          "SD/Sederajat": 123100,
+          "SMP/Sederajat": 123000,
+          "SMA/Sederajat": 210500,
+          "Diploma (D1-D3)": 69600,
+          "Sarjana/Pascasarjana (S1-S3)": 144600
+        },
+        "gender": {
+          "Laki-laki": 374306,
+          "Perempuan": 379194
+        },
+        "agama": {
+          "Islam": 419866,
+          "Kristen": 142573,
+          "Katolik": 80841,
+          "Buddha": 61482,
+          "Hindu": 44431,
+          "Konghucu": 4307
+        }
+      },
+      "Balikpapan Utara": {
+        "ringkasan": {
+          "luasAreaKm2": 132.17,
+          "totalPenduduk": 210100,
+          "kepadatanPenduduk": 1590
+        },
+        "usia": {
+          "0-14 Tahun": 47000,
+          "15-24 Tahun": 37000,
+          "25-44 Tahun": 73100,
+          "45-64 Tahun": 40300,
+          "65+ Tahun": 12700
+        },
+        "pendidikan": {
+          "Tidak/Belum Sekolah": 24400,
+          "SD/Sederajat": 33200,
+          "SMP/Sederajat": 31200,
+          "SMA/Sederajat": 79300,
+          "Diploma (D1-D3)": 10800,
+          "Sarjana/Pascasarjana (S1-S3)": 31200
+        },
+        "gender": {
+          "Laki-laki": 107151,
+          "Perempuan": 102949
+        },
+        "agama": {
+          "Islam": 182787,
+          "Kristen": 17859,
+          "Katolik": 6303,
+          "Buddha": 2101,
+          "Hindu": 840,
+          "Konghucu": 210
+        }
+      },
+      "Balikpapan Selatan": {
+        "ringkasan": {
+          "luasAreaKm2": 37.82,
+          "totalPenduduk": 164800,
+          "kepadatanPenduduk": 4357
+        },
+        "usia": {
+          "0-14 Tahun": 30500,
+          "15-24 Tahun": 55300,
+          "25-44 Tahun": 41000,
+          "45-64 Tahun": 28200,
+          "65+ Tahun": 9800
+        },
+        "pendidikan": {
+          "Tidak/Belum Sekolah": 15700,
+          "SD/Sederajat": 19600,
+          "SMP/Sederajat": 20500,
+          "SMA/Sederajat": 42000,
+          "Diploma (D1-D3)": 13700,
+          "Sarjana/Pascasarjana (S1-S3)": 53300
+        },
+        "gender": {
+          "Laki-laki": 79400,
+          "Perempuan": 85400
+        },
+        "agama": {
+          "Islam": 56800,
+          "Kristen": 74800,
+          "Katolik": 20500,
+          "Buddha": 7800,
+          "Hindu": 3900,
+          "Konghucu": 1000
+        }
+      },
+      "Balikpapan Tengah": {
+        "ringkasan": {
+          "luasAreaKm2": 11.07,
+          "totalPenduduk": 110500,
+          "kepadatanPenduduk": 9982
+        },
+        "usia": {
+          "0-14 Tahun": 18700,
+          "15-24 Tahun": 16800,
+          "25-44 Tahun": 25500,
+          "45-64 Tahun": 37700,
+          "65+ Tahun": 11800
+        },
+        "pendidikan": {
+          "Tidak/Belum Sekolah": 10800,
+          "SD/Sederajat": 13800,
+          "SMP/Sederajat": 14700,
+          "SMA/Sederajat": 23600,
+          "Diploma (D1-D3)": 30900,
+          "Sarjana/Pascasarjana (S1-S3)": 16700
+        },
+        "gender": {
+          "Laki-laki": 53200,
+          "Perempuan": 57300
+        },
+        "agama": {
+          "Islam": 34400,
+          "Kristen": 17700,
+          "Katolik": 11800,
+          "Buddha": 41700,
+          "Hindu": 3400,
+          "Konghucu": 1500
+        }
+      },
+      "Balikpapan Barat": {
+        "ringkasan": {
+          "luasAreaKm2": 179.95,
+          "totalPenduduk": 96900,
+          "kepadatanPenduduk": 538
+        },
+        "usia": {
+          "0-14 Tahun": 34100,
+          "15-24 Tahun": 17600,
+          "25-44 Tahun": 23600,
+          "45-64 Tahun": 15700,
+          "65+ Tahun": 5900
+        },
+        "pendidikan": {
+          "Tidak/Belum Sekolah": 12800,
+          "SD/Sederajat": 31100,
+          "SMP/Sederajat": 17700,
+          "SMA/Sederajat": 23500,
+          "Diploma (D1-D3)": 3900,
+          "Sarjana/Pascasarjana (S1-S3)": 7900
+        },
+        "gender": {
+          "Laki-laki": 49419,
+          "Perempuan": 47481
+        },
+        "agama": {
+          "Islam": 88179,
+          "Kristen": 5814,
+          "Katolik": 1938,
+          "Buddha": 581,
+          "Hindu": 291,
+          "Konghucu": 97
+        }
+      },
+      "Balikpapan Kota": {
+        "ringkasan": {
+          "luasAreaKm2": 10.22,
+          "totalPenduduk": 87600,
+          "kepadatanPenduduk": 8571
+        },
+        "usia": {
+          "0-14 Tahun": 16700,
+          "15-24 Tahun": 14800,
+          "25-44 Tahun": 29600,
+          "45-64 Tahun": 18700,
+          "65+ Tahun": 7800
+        },
+        "pendidikan": {
+          "Tidak/Belum Sekolah": 8300,
+          "SD/Sederajat": 10800,
+          "SMP/Sederajat": 11800,
+          "SMA/Sederajat": 21600,
+          "Diploma (D1-D3)": 6900,
+          "Sarjana/Pascasarjana (S1-S3)": 28200
+        },
+        "gender": {
+          "Laki-laki": 42500,
+          "Perempuan": 45100
+        },
+        "agama": {
+          "Islam": 27500,
+          "Kristen": 15700,
+          "Katolik": 34500,
+          "Buddha": 6900,
+          "Hindu": 2000,
+          "Konghucu": 1000
+        }
+      },
+      "Balikpapan Timur": {
+        "ringkasan": {
+          "luasAreaKm2": 132.07,
+          "totalPenduduk": 83600,
+          "kepadatanPenduduk": 633
+        },
+        "usia": {
+          "0-14 Tahun": 15600,
+          "15-24 Tahun": 12700,
+          "25-44 Tahun": 17500,
+          "45-64 Tahun": 13700,
+          "65+ Tahun": 24100
+        },
+        "pendidikan": {
+          "Tidak/Belum Sekolah": 10700,
+          "SD/Sederajat": 14600,
+          "SMP/Sederajat": 27100,
+          "SMA/Sederajat": 20500,
+          "Diploma (D1-D3)": 3400,
+          "Sarjana/Pascasarjana (S1-S3)": 7300
+        },
+        "gender": {
+          "Laki-laki": 42636,
+          "Perempuan": 40964
+        },
+        "agama": {
+          "Islam": 30200,
+          "Kristen": 10700,
+          "Katolik": 5800,
+          "Buddha": 2400,
+          "Hindu": 34000,
+          "Konghucu": 500
+        }
+      }
+    }
+  },
+  "datasets": [
+    {
+      "id": 1,
+      "tahun": "2026",
+      "namaFile": "jumlah_penduduk_bpp_2026.csv",
+      "jenisData": "Jumlah Penduduk",
+      "ukuranFile": "4MB"
+    },
+    {
+      "id": 2,
+      "tahun": "2026",
+      "namaFile": "usia_penduduk_bpp_2026.csv",
+      "jenisData": "Usia",
+      "ukuranFile": "2MB"
+    },
+    {
+      "id": 3,
+      "tahun": "2026",
+      "namaFile": "gender_penduduk_bpp_2026.csv",
+      "jenisData": "Gender",
+      "ukuranFile": "3MB"
+    },
+    {
+      "id": 4,
+      "tahun": "2026",
+      "namaFile": "pendidikan_penduduk_bpp_2026.csv",
+      "jenisData": "Tingkat Pendidikan",
+      "ukuranFile": "500KB"
+    },
+    {
+      "id": 5,
+      "tahun": "2026",
+      "namaFile": "agama_penduduk_bpp_2026.csv",
+      "jenisData": "Agama",
+      "ukuranFile": "1MB"
+    },
+    {
+      "id": 6,
+      "tahun": "2025",
+      "namaFile": "jumlah_penduduk_bpp_2025.csv",
+      "jenisData": "Jumlah Penduduk",
+      "ukuranFile": "3.8MB"
+    },
+    {
+      "id": 7,
+      "tahun": "2025",
+      "namaFile": "usia_penduduk_bpp_2025.csv",
+      "jenisData": "Usia",
+      "ukuranFile": "1.9MB"
+    },
+    {
+      "id": 8,
+      "tahun": "2025",
+      "namaFile": "gender_penduduk_bpp_2025.csv",
+      "jenisData": "Gender",
+      "ukuranFile": "2.9MB"
+    },
+    {
+      "id": 9,
+      "tahun": "2025",
+      "namaFile": "pendidikan_penduduk_bpp_2025.csv",
+      "jenisData": "Tingkat Pendidikan",
+      "ukuranFile": "480KB"
+    },
+    {
+      "id": 10,
+      "tahun": "2025",
+      "namaFile": "agama_penduduk_bpp_2025.csv",
+      "jenisData": "Agama",
+      "ukuranFile": "950KB"
+    }
+  ]
+}
