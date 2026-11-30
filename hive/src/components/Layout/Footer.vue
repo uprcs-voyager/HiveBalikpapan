@@ -23,8 +23,23 @@ import vue_logo from '@/components/icons/logos/vue_logo.svg'
 
         <div id="dev_contact">
           <h2 class="text-sm text-white md:text-md cursor-pointer">Contact the developer at:</h2>
-          <p class="text-sm text-white md:text-md cursor-pointer">greenglass0k@gmail.com</p>
-          <p class="text-sm text-white md:text-md cursor-pointer">github.com/uprcs-voyager</p>
+           <!-- Email -->
+  <p class="text-sm text-white md:text-md">
+    <a href="mailto:greenglass0k@gmail.com"
+       class="cursor-pointer hover:underline">
+      greenglass0k@gmail.com
+    </a>
+  </p>
+
+  <!-- GitHub -->
+  <p class="text-sm text-white md:text-md">
+    <a href="https://github.com/uprcs-voyager"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="cursor-pointer hover:underline">
+      github.com/uprcs-voyager
+    </a>
+  </p>
         </div>
       </div>
       <!-- Hive balikpapan quick overview -->
@@ -53,11 +68,32 @@ import vue_logo from '@/components/icons/logos/vue_logo.svg'
       <!-- Techstack -->
 
       <!-- Data & Attribution -->
-      <div class="flex flex-col gap-2">
+    <div class="flex flex-col items-start gap-2">
         <h1 class="text-lg text-white">Data & Attribution</h1>
-        <p class="text-md text-white cursor-pointer">Badan Pusat Statistik Kota Balikpapan</p>
-        <p class="text-md text-white cursor-pointer">GDAM maps and data</p>
-        <p class="text-md text-white cursor-pointer">Open Street Map</p>
+        <a
+          href="https://balikpapankota.bps.go.id"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-md text-white hover:underline"
+        >
+          Badan Pusat Statistik Kota Balikpapan
+        </a>
+        <a
+          href="https://gadm.org"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-md text-white hover:underline"
+        >
+          GADM maps and data
+        </a>
+        <a
+          href="https://www.openstreetmap.org"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-md text-white hover:underline"
+        >
+          Open Street Map
+        </a>
       </div>
       <!-- Data & Attribution -->
 
