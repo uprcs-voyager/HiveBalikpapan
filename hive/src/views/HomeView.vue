@@ -155,21 +155,35 @@ const currentRingkasan = computed(() => {
 </script>
 
 <template>
-  <!-- mobile: 1 kolom  tablet: 2 kolom  desktop: block penuh -->
-  <div class="relative w-full  bg-sky-300 grid grid-cols-1 md:grid-cols-2 lg:block lg:h-165 gap-4 p-4 md:p-6 lg:p-0 overflow-x-hidden">
+  <!-- mobile: 1 kolom  tablet: 2 kolom  desktop: block -->
+  <div class="relative w-full  bg-sky-300 grid grid-cols-1 md:grid-cols-2 lg:block lg:h-165 gap-4 p-4 md:p-6 lg:p-0 ">
     
     <!--  AREA PETA urutan pertama di Mobile, urutan kedua di Tablet inii di atur di order -->
-    <section class="order-2 md:order-1 md:col-span-full w-full h-80 md:h-96 lg:h-full rounded-2xl lg:rounded-none overflow-hidden bg-white lg:bg-sky-300">
+    <section class="relative order-2 md:order-1 md:col-span-full w-full h-80 md:h-96 lg:h-full rounded-2xl lg:rounded-none overflow-hidden bg-white lg:bg-sky-300">
      <BalikpapanMap
     :data-kecamatan="mapOverlayData"
     :selected-area="selectedArea"
     @select-area="(nama) => (selectedArea = nama)"
   />
+  
+  <div class="md:hidden absolute bottom-2 inset-x-2  bg-blue-950/90 text-white text-xs px-3 py-2 rounded-xl shadow-md pointer-events-none">
+        <template v-if="mapOverlayData[selectedArea]">
+          <p class="font-semibold">{{ selectedArea }}</p>
+          <p class="text-sky-200">
+            {{ mapOverlayData[selectedArea]?.label }}:
+            {{ mapOverlayData[selectedArea]?.value.toLocaleString('id-ID') }} Jiwa
+          </p>
+        </template>
+        <p v-else class="text-center text-sky-100">
+          Ketuk wilayah kecamatan pada peta untuk melihat detail data
+        </p>
+      </div>
+
     </section>
 
     <!-- SIDEBAR KIRI / FILTER urutan kesatu di Mobile, urutan kedua di tablet -->
     <aside
-      class="order-1 md:order-2 lg:absolute lg:left-0 lg:top-6 lg:z-20 lg:w-72 transition-transform duration-300"
+      class="order-1 md:order-2 lg:absolute lg:left-0 lg:top-6 lg:z-40 lg:w-72 transition-transform duration-300 "
       :class="isLeftOpen ? 'lg:translate-x-0' : 'lg:-translate-x-full'"
     >
       <div class="relative bg-blue-900 text-white p-5 rounded-2xl lg:rounded-l-none flex flex-col gap-4 shadow-lg">
@@ -194,7 +208,7 @@ const currentRingkasan = computed(() => {
             :key="cat"
             type="button"
             @click="selectedCategory = cat"
-            class="w-full py-1.5 px-3 rounded-md text-sm font-medium transition-colors cursor-pointer"
+            class="w-full py-1.5 px-3 rounded-md text-sm md:text-lg font-medium transition-colors cursor-pointer"
             :class="selectedCategory === cat ? 'bg-sky-500 text-white' : 'bg-white text-blue-900 hover:bg-sky-100'"
           >
             {{ cat }}
@@ -264,7 +278,7 @@ const currentRingkasan = computed(() => {
     </aside>
 
     <!-- legenda warna warni yang dibawaj -->
-<section class="order-4 absolute inset-x-0 bottom-0 md:col-span-full lg:absolute lg:bottom-0 lg:inset-x-0 lg:z-10 bg-blue-950 text-white py-3 px-6 rounded-t-2xl flex flex-wrap justify-center gap-x-6 gap-y-2 text-xs md:text-sm">
+<section class="order-4 md:static md:order-1 absolute inset-x-0 bottom-0 md:col-span-full lg:absolute lg:bottom-0 lg:inset-x-0 lg:z-10 bg-blue-950 text-white py-3 px-6 rounded-t-2xl md:rounded-none flex flex-wrap justify-center gap-x-6 gap-y-2 text-xs md:text-sm">
   <div
     v-for="item in currentLegend"
     :key="item.label"

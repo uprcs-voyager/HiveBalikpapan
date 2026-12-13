@@ -55,22 +55,22 @@ const kelompokTerbesar = computed(() => {
       </pieChart>
 
       <!-- COLORED LEGENDS -->
-      <div id="legends_wrapper" class="flex lg:gap-y-2 flex-col w-full justify-center text-sm">
+      <div id="legends_wrapper" class="flex lg:gap-y-3 gap-y-2.5 md:gap-y-3  flex-col w-full justify-center text-sm">
         <div
           v-for="(label, index) in labelAgama"
           :key="index"
           id="legends"
-          lass="flex items-center justify-between w-full"
+          class="flex items-center justify-between w-full"
         >
           <div id="colored" class="flex gap-3 items-center">
             <span
               class="w-3.5 h-3.5 rounded shrink-0"
               :style="{ backgroundColor: warnaAgama[index] }"
             ></span>
-            <span class="text-black">{{ label }}</span>
+            <span class="text-black w-15 lg:w-20 md:w-16">{{ label }}</span>
 
             <div>
-              <span class="text-black">{{ dataAgamaPersen[index] }}%</span>
+              <span class="flex text-black">{{ dataAgamaPersen[index] }}%</span>
             </div>
           </div>
         </div>

@@ -5,8 +5,8 @@ const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
   routes: [
     {
-      path: '/home',
-      name: 'home',
+      path: '/map',
+      name: 'map',
       component: HomeView,
     },
     {
@@ -44,7 +44,7 @@ const router = createRouter({
     },
 
     {
-      path: '/about',
+      path: '/home',
       name: 'about',
       // route level code-splitting
       // this generates a separate chunk (About.[hash].js) for this route

@@ -1,15 +1,32 @@
 <script setup lang="ts">
-import {ref} from 'vue'
+import {ref, computed} from 'vue'
 import box_whiteBackground from '@/components/page_components/box_whiteBackground.vue';
 import BaseTable, { type TableColumn } from '@/components/page_components/baseTable.vue'
 import dropdownButton from '@/components/page_components/buttons/dropdownButton.vue';
 import blueButton from '@/components/page_components/buttons/blueButton.vue';
+import rawData from '@/data/demografiBalikpapan.json'
 
 
 
-const tahunList = ['2026', '2025']
-const selectedTahun = ref('2026')
+type DatasetItem = {
+  id: number
+  tahun: string
+  namaFile: string
+  jenisData: string
+  ukuranFile: string
+}
 
+const allDatasets = (rawData.datasets ?? []) as DatasetItem[]
+
+// = DAFTAR TAHUN DINAMIS DARI JSON=
+const tahunList = computed<string[]>(() => {
+  const unique = Array.from(new Set(allDatasets.map((d) => d.tahun)))
+  return unique.sort((a, b) => b.localeCompare(a)) // 2026, 2025
+})
+
+const selectedTahun = ref<string>(tahunList.value[0] ?? '')
+
+//  KOLOM TABEL 
 const columns: TableColumn[] = [
   { key: 'nomor', label: 'Nomor', align: 'center' },
   { key: 'namaFile', label: 'Nama File', align: 'left', sortable: true },
@@ -19,27 +36,28 @@ const columns: TableColumn[] = [
   { key: 'aksi', label: 'Aksi', align: 'center', sortable: true },
 ]
 
+// = AMBIL EXT FILE UNTUK KOLOM 'tipe'
+function getFileType(namaFile: string): string {
+  const ext = namaFile.split('.').pop()?.toUpperCase() ?? '-'
+  return ext
+}
 
-// ini buat ngatur modal 
+//BARIS TABEL DINAMIS (filter by tahun + mapping field) 
+const datasetRows = computed(() => {
+  return allDatasets
+    .filter((d) => d.tahun === selectedTahun.value)
+    .map((d, idx) => ({
+      nomor: `#${idx + 1}`,
+      namaFile: d.namaFile,
+      jenisData: d.jenisData,
+      ukuran: d.ukuranFile,
+      tipe: getFileType(d.namaFile),
+    }))
+})
+
+
 const activeModal = ref<'confirm-all' | 'thanks' | null>(null)
 const selectedFileName = ref('')
-
-const dummyDatasets = [
-  {
-    nomor: '#1',
-    namaFile: 'jumlah_penduduk_bpp_2026',
-    jenisData: 'Jumlah Penduduk',
-    ukuran: '4Mb',
-    tipe: 'PDF',
-  },
-  {
-    nomor: '#2',
-    namaFile: 'usia_penduduk_bpp_2026',
-    jenisData: 'Usia',
-    ukuran: '2Mb',
-    tipe: 'PDF',
-  },
-]
 
 // ini buat tombol yanf ada di tabel
 function handleDownloadSingle(namaFile: string) {
@@ -60,10 +78,10 @@ function confirmDownloadAll() {
 
              <!-- DATASET HEADER -->
       <section id="comparison_header" class="col-span-full">
-        <h1 class="hidden md:block md:text-start text-2xl text-blue-600 text-center font-bold">
+        <h1 class="hidden md:block md:text-start text-2xl text-blue-600 text-center font-bold lg:text-3xl">
           Kumpulan Dataset Statistik Demografi Penduduk Kota Balikpapan
         </h1>
-         <p class="hidden lg:block text-md text-black text-start">
+         <p class="hidden lg:block lg:text-xl text-md text-black text-start">
             Dataset pada website ini disediakan dalam bentuk PDF yang dapat anda download melalui table di bawah ini
         </p>
 
@@ -87,7 +105,7 @@ function confirmDownloadAll() {
   <blueButton
     title="Download Semua Data"
     @click="activeModal = 'confirm-all'"
-    class=""
+    class="text-xs py-2 md:text-md md:p-3 "
   />
 
   <!-- Posisi Kanan (Mobile & Desktop) -->
@@ -100,7 +118,7 @@ function confirmDownloadAll() {
   </div>
 </div>
 
-<BaseTable :column="columns" :rows="dummyDatasets" divider-color="black">
+<BaseTable :column="columns" :rows="datasetRows" divider-color="black">
   <template #aksi="{ row }">
     <blueButton
       title="Download"

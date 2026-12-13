@@ -15,12 +15,12 @@ defineProps<{
     />
 
     <!-- Lapisan Gelap & Judul Tengah -->
-    <div class="absolute inset-0 bg-black/50 flex justify-center items-center px-6 text-center">
+    <div class="absolute inset-0 bg-black/70 flex justify-center items-center px-6 text-center">
       <div class="flex flex-col items-center">
-        <h3 class="text-sky-300 font-semibold text-lg sm:text-xl ">
+        <h3 class="text-sky-200 font-semibold text-lg sm:text-xl ">
           {{ title }}
         </h3>
-        <span class="w-3/4 border-b-2 border-sky-400 mt-2"></span>
+        <span class="w-3/4 mt-2"></span>
       </div>
     </div>
   </div>

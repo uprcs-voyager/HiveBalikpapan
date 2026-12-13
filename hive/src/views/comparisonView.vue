@@ -174,8 +174,8 @@ const rows = computed(() => {
         <!-- KELOMPOK DATA A  -->
         <!-- tambahin flex-1 buat nambah Jenis kelamin -->
         <div id="usiaPenduduk" class="flex flex-col justify-center md:items-center w-full flex-1 gap-2 pt-9 md:pt-2 h-full">
-            <h1 class="md:hidden text-start text-black font-bold">Kelompok Data A</h1>
-            <p class="text-sm text-start text-black">Tahun Data Demografi</p>
+            <h1 class="md:hidden text-start text-black font-bold lg:text-md">Kelompok Data A</h1>
+            <p class="text-sm text-start lg:text-lg text-black">Tahun Data Demografi</p>
             <div class="md:hidden">
                 <dropdownButton :items="Tahun" v-model="tahunDataA"></dropdownButton>
             </div>
@@ -225,8 +225,8 @@ const rows = computed(() => {
 
         <!-- KELOMPOK DATA B -->
         <div id="usiaPenduduk" class="flex flex-col  justify-center md:items-center w-full flex-1 gap-2 pt-9 md:pt-2 h-full">
-            <h1 class="md:hidden text-start text-black font-bold">Kelompok Data B</h1>
-            <p class="text-sm text-start text-black">Tahun Data Demografi</p>
+            <h1 class="md:hidden text-start text-black font-bold lg:text-md">Kelompok Data B</h1>
+            <p class="text-sm text-start lg:text-lg text-black">Tahun Data Demografi</p>
             <div class="md:hidden">
                 <dropdownButton :items="Tahun" v-model="tahunDataB"></dropdownButton>
             </div>

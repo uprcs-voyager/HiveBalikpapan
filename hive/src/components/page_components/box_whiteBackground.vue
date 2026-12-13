@@ -15,17 +15,19 @@ defineProps<{
   >
     <!-- HEADER -->
     <div id="header" class="text-start">
-      <h1 class="md:pb-2 text-black pb-2">{{ title }}</h1>
+      <h1 class="md:pb-2 text-black pb-2 lg:text-lg">{{ title }}</h1>
       <p class="text-gray-600">{{ subtitle }}</p>
     </div>
     <!-- HEADER -->
 
     <!-- CHART -->
-    <slot/>
+    <div class="flex-1 flex flex-col justify-center">
+      <slot/>
+    </div>
     <!-- CHART -->
 
     <!-- FOOTER -->
-    <div class="text-md text-black">
+    <div class="text-md text-black mt-auto lg:text-lg">
       <span class="">{{ footer }}</span>
     </div>
     <!-- FOOTER -->

@@ -66,7 +66,7 @@ const alignClass = (align?: 'left' | 'center' | 'right') => {
           <td
             v-for="col in column"
             :key="col.key"
-            class="py-3.5 px-4 text-black whitespace-nowrap"
+            class="py-3.5 px-4 text-black whitespace-nowrap lg:text-lg"
             :class="alignClass(col.align)"
           >
             <!-- Scoped Slot: Jika halaman induk mengirim template khusus untuk kolom ini, render itu.

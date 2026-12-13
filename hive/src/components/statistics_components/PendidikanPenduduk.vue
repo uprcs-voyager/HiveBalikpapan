@@ -37,14 +37,14 @@ const kelompokTerbesar = computed(() => {
 
 <template>
   <box_whiteBackground
-:title="`Jenis Kelamin Penduduk (${wilayah} - ${tahun})`"
-    subtitle="Persentase dan Jumlah Penduduk pria dan perempuan"
-    :footer="`Rasio Penduduk Pria dan Perempuan: ${kelompokTerbesar}`"
+:title="`Pendidikan Penduduk  (${wilayah} - ${tahun})`"
+    subtitle="Persentase jenjang pendidikan penduduk"
+    :footer="`Kelompok jenjang pendidikan terbesar: ${kelompokTerbesar}`"
   >
 
 <barChart_horizontal
 :items="pendidikanItems"
-      unit="%"
+unit="%"
 >
 
 </barChart_horizontal>

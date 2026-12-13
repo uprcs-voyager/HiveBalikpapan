@@ -14,11 +14,11 @@ defineProps<{
 
 
 <template>
-  <div class="flex flex-col items-center gap-3 w-full">
+  <div class="flex flex-col items-center gap-3 w-full md:h-80 lg:h-full">
     <!-- Judul Atas Opsional -->
     <p
       v-if="topTitle"
-      class="text-sky-500 text-center text-md sm:text-base md:text-xl font-medium max-w-xs "
+      class="text-blue-700 text-center text-md sm:text-base md:text-xl font-medium max-w-xs "
     >
       {{ topTitle }}
     </p>
@@ -37,7 +37,7 @@ defineProps<{
 
       <!-- Lapisan Gelap & Teks Tengah -->
       <div
-        class="absolute inset-0 bg-slate-900/65  flex justify-center items-center px-6 text-center"
+        class="absolute inset-y-0 inset-x-0 bg-slate-900/65  flex justify-center items-center px-6 text-center"
       >
         <span class="text-gray-100 text-base sm:text-lg md:text-xl font-medium leading-relaxed">
           {{ overlayText }}

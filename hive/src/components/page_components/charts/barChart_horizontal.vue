@@ -76,7 +76,7 @@ const formatDisplay = (item: horizontalBarItem): string => {
             </div>
 
             <!-- nilai numerik yang disebelah kanan -->
-            <span class="text-sm md:text-md md:w-10 font-medium text-black text-right">
+            <span class="text-xs  md:text-md  w-10  font-medium text-black text-right">
             {{ formatDisplay(item)}}
             </span>
         </div>

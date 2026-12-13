@@ -246,241 +246,241 @@
       "Seluruh Balikpapan": {
         "ringkasan": {
           "luasAreaKm2": 503.3,
-          "totalPenduduk": 753500,
-          "kepadatanPenduduk": 1497,
+          "totalPenduduk": 704000,
+          "kepadatanPenduduk": 1399,
           "kecamatanTertinggi": "Kecamatan Balikpapan Utara",
           "kecamatanTerendah": "Kecamatan Balikpapan Timur"
         },
         "usia": {
-          "0-14 Tahun": 162600,
-          "15-24 Tahun": 154200,
-          "25-44 Tahun": 210300,
-          "45-64 Tahun": 154300,
-          "65+ Tahun": 72100
+          "0-14 Tahun": 165000,
+          "15-24 Tahun": 154000,
+          "25-44 Tahun": 179000,
+          "45-64 Tahun": 133000,
+          "65+ Tahun": 73000
         },
         "pendidikan": {
-          "Tidak/Belum Sekolah": 82700,
-          "SD/Sederajat": 123100,
-          "SMP/Sederajat": 123000,
-          "SMA/Sederajat": 210500,
-          "Diploma (D1-D3)": 69600,
-          "Sarjana/Pascasarjana (S1-S3)": 144600
+          "Tidak/Belum Sekolah": 103000,
+          "SD/Sederajat": 132000,
+          "SMP/Sederajat": 138000,
+          "SMA/Sederajat": 156000,
+          "Diploma (D1-D3)": 84000,
+          "Sarjana/Pascasarjana (S1-S3)": 91000
         },
         "gender": {
-          "Laki-laki": 374306,
-          "Perempuan": 379194
+          "Laki-laki": 378000,
+          "Perempuan": 326000
         },
         "agama": {
-          "Islam": 419866,
-          "Kristen": 142573,
-          "Katolik": 80841,
-          "Buddha": 61482,
-          "Hindu": 44431,
-          "Konghucu": 4307
+          "Islam": 308000,
+          "Kristen": 162000,
+          "Katolik": 110000,
+          "Buddha": 83000,
+          "Hindu": 31500,
+          "Konghucu": 9500
         }
       },
       "Balikpapan Utara": {
         "ringkasan": {
           "luasAreaKm2": 132.17,
-          "totalPenduduk": 210100,
-          "kepadatanPenduduk": 1590
+          "totalPenduduk": 185000,
+          "kepadatanPenduduk": 1400
         },
         "usia": {
-          "0-14 Tahun": 47000,
-          "15-24 Tahun": 37000,
-          "25-44 Tahun": 73100,
-          "45-64 Tahun": 40300,
-          "65+ Tahun": 12700
+          "0-14 Tahun": 65000,
+          "15-24 Tahun": 42000,
+          "25-44 Tahun": 45000,
+          "45-64 Tahun": 23000,
+          "65+ Tahun": 10000
         },
         "pendidikan": {
-          "Tidak/Belum Sekolah": 24400,
-          "SD/Sederajat": 33200,
-          "SMP/Sederajat": 31200,
-          "SMA/Sederajat": 79300,
-          "Diploma (D1-D3)": 10800,
-          "Sarjana/Pascasarjana (S1-S3)": 31200
+          "Tidak/Belum Sekolah": 30000,
+          "SD/Sederajat": 40000,
+          "SMP/Sederajat": 58000,
+          "SMA/Sederajat": 35000,
+          "Diploma (D1-D3)": 8000,
+          "Sarjana/Pascasarjana (S1-S3)": 14000
         },
         "gender": {
-          "Laki-laki": 107151,
-          "Perempuan": 102949
+          "Laki-laki": 105000,
+          "Perempuan": 80000
         },
         "agama": {
-          "Islam": 182787,
-          "Kristen": 17859,
-          "Katolik": 6303,
-          "Buddha": 2101,
-          "Hindu": 840,
-          "Konghucu": 210
+          "Islam": 95000,
+          "Kristen": 52000,
+          "Katolik": 20000,
+          "Buddha": 11000,
+          "Hindu": 5500,
+          "Konghucu": 1500
         }
       },
       "Balikpapan Selatan": {
         "ringkasan": {
           "luasAreaKm2": 37.82,
-          "totalPenduduk": 164800,
-          "kepadatanPenduduk": 4357
+          "totalPenduduk": 142000,
+          "kepadatanPenduduk": 3755
         },
         "usia": {
-          "0-14 Tahun": 30500,
-          "15-24 Tahun": 55300,
-          "25-44 Tahun": 41000,
-          "45-64 Tahun": 28200,
-          "65+ Tahun": 9800
+          "0-14 Tahun": 22000,
+          "15-24 Tahun": 25000,
+          "25-44 Tahun": 32000,
+          "45-64 Tahun": 48000,
+          "65+ Tahun": 15000
         },
         "pendidikan": {
-          "Tidak/Belum Sekolah": 15700,
-          "SD/Sederajat": 19600,
-          "SMP/Sederajat": 20500,
-          "SMA/Sederajat": 42000,
-          "Diploma (D1-D3)": 13700,
-          "Sarjana/Pascasarjana (S1-S3)": 53300
+          "Tidak/Belum Sekolah": 14000,
+          "SD/Sederajat": 18000,
+          "SMP/Sederajat": 20000,
+          "SMA/Sederajat": 26000,
+          "Diploma (D1-D3)": 44000,
+          "Sarjana/Pascasarjana (S1-S3)": 20000
         },
         "gender": {
-          "Laki-laki": 79400,
-          "Perempuan": 85400
+          "Laki-laki": 82000,
+          "Perempuan": 60000
         },
         "agama": {
-          "Islam": 56800,
-          "Kristen": 74800,
-          "Katolik": 20500,
-          "Buddha": 7800,
-          "Hindu": 3900,
-          "Konghucu": 1000
+          "Islam": 88000,
+          "Kristen": 24000,
+          "Katolik": 14000,
+          "Buddha": 9000,
+          "Hindu": 5000,
+          "Konghucu": 2000
         }
       },
       "Balikpapan Tengah": {
         "ringkasan": {
           "luasAreaKm2": 11.07,
-          "totalPenduduk": 110500,
-          "kepadatanPenduduk": 9982
+          "totalPenduduk": 125000,
+          "kepadatanPenduduk": 11292
         },
         "usia": {
-          "0-14 Tahun": 18700,
-          "15-24 Tahun": 16800,
-          "25-44 Tahun": 25500,
-          "45-64 Tahun": 37700,
-          "65+ Tahun": 11800
+          "0-14 Tahun": 21000,
+          "15-24 Tahun": 26000,
+          "25-44 Tahun": 47000,
+          "45-64 Tahun": 21000,
+          "65+ Tahun": 10000
         },
         "pendidikan": {
-          "Tidak/Belum Sekolah": 10800,
-          "SD/Sederajat": 13800,
-          "SMP/Sederajat": 14700,
-          "SMA/Sederajat": 23600,
-          "Diploma (D1-D3)": 30900,
-          "Sarjana/Pascasarjana (S1-S3)": 16700
+          "Tidak/Belum Sekolah": 12000,
+          "SD/Sederajat": 16000,
+          "SMP/Sederajat": 19000,
+          "SMA/Sederajat": 48000,
+          "Diploma (D1-D3)": 14000,
+          "Sarjana/Pascasarjana (S1-S3)": 16000
         },
         "gender": {
-          "Laki-laki": 53200,
-          "Perempuan": 57300
+          "Laki-laki": 69000,
+          "Perempuan": 56000
         },
         "agama": {
-          "Islam": 34400,
-          "Kristen": 17700,
-          "Katolik": 11800,
-          "Buddha": 41700,
-          "Hindu": 3400,
-          "Konghucu": 1500
+          "Islam": 32000,
+          "Kristen": 22000,
+          "Katolik": 46000,
+          "Buddha": 18000,
+          "Hindu": 5000,
+          "Konghucu": 2000
         }
       },
       "Balikpapan Barat": {
         "ringkasan": {
           "luasAreaKm2": 179.95,
-          "totalPenduduk": 96900,
-          "kepadatanPenduduk": 538
+          "totalPenduduk": 84000,
+          "kepadatanPenduduk": 467
         },
         "usia": {
-          "0-14 Tahun": 34100,
-          "15-24 Tahun": 17600,
-          "25-44 Tahun": 23600,
-          "45-64 Tahun": 15700,
-          "65+ Tahun": 5900
+          "0-14 Tahun": 15000,
+          "15-24 Tahun": 13000,
+          "25-44 Tahun": 18000,
+          "45-64 Tahun": 14000,
+          "65+ Tahun": 24000
         },
         "pendidikan": {
-          "Tidak/Belum Sekolah": 12800,
-          "SD/Sederajat": 31100,
-          "SMP/Sederajat": 17700,
-          "SMA/Sederajat": 23500,
-          "Diploma (D1-D3)": 3900,
-          "Sarjana/Pascasarjana (S1-S3)": 7900
+          "Tidak/Belum Sekolah": 29000,
+          "SD/Sederajat": 16000,
+          "SMP/Sederajat": 14000,
+          "SMA/Sederajat": 15000,
+          "Diploma (D1-D3)": 4000,
+          "Sarjana/Pascasarjana (S1-S3)": 6000
         },
         "gender": {
-          "Laki-laki": 49419,
-          "Perempuan": 47481
+          "Laki-laki": 36000,
+          "Perempuan": 48000
         },
         "agama": {
-          "Islam": 88179,
-          "Kristen": 5814,
-          "Katolik": 1938,
-          "Buddha": 581,
-          "Hindu": 291,
-          "Konghucu": 97
+          "Islam": 26000,
+          "Kristen": 12000,
+          "Katolik": 8000,
+          "Buddha": 32000,
+          "Hindu": 4500,
+          "Konghucu": 1500
         }
       },
       "Balikpapan Kota": {
         "ringkasan": {
           "luasAreaKm2": 10.22,
-          "totalPenduduk": 87600,
-          "kepadatanPenduduk": 8571
+          "totalPenduduk": 96000,
+          "kepadatanPenduduk": 9393
         },
         "usia": {
-          "0-14 Tahun": 16700,
-          "15-24 Tahun": 14800,
-          "25-44 Tahun": 29600,
-          "45-64 Tahun": 18700,
-          "65+ Tahun": 7800
+          "0-14 Tahun": 16000,
+          "15-24 Tahun": 34000,
+          "25-44 Tahun": 22000,
+          "45-64 Tahun": 16000,
+          "65+ Tahun": 8000
         },
         "pendidikan": {
-          "Tidak/Belum Sekolah": 8300,
-          "SD/Sederajat": 10800,
-          "SMP/Sederajat": 11800,
-          "SMA/Sederajat": 21600,
-          "Diploma (D1-D3)": 6900,
-          "Sarjana/Pascasarjana (S1-S3)": 28200
+          "Tidak/Belum Sekolah": 10000,
+          "SD/Sederajat": 32000,
+          "SMP/Sederajat": 16000,
+          "SMA/Sederajat": 18000,
+          "Diploma (D1-D3)": 8000,
+          "Sarjana/Pascasarjana (S1-S3)": 12000
         },
         "gender": {
-          "Laki-laki": 42500,
-          "Perempuan": 45100
+          "Laki-laki": 55000,
+          "Perempuan": 41000
         },
         "agama": {
-          "Islam": 27500,
-          "Kristen": 15700,
-          "Katolik": 34500,
-          "Buddha": 6900,
-          "Hindu": 2000,
-          "Konghucu": 1000
+          "Islam": 25000,
+          "Kristen": 41000,
+          "Katolik": 15000,
+          "Buddha": 9000,
+          "Hindu": 4500,
+          "Konghucu": 1500
         }
       },
       "Balikpapan Timur": {
         "ringkasan": {
           "luasAreaKm2": 132.07,
-          "totalPenduduk": 83600,
-          "kepadatanPenduduk": 633
+          "totalPenduduk": 72000,
+          "kepadatanPenduduk": 545
         },
         "usia": {
-          "0-14 Tahun": 15600,
-          "15-24 Tahun": 12700,
-          "25-44 Tahun": 17500,
-          "45-64 Tahun": 13700,
-          "65+ Tahun": 24100
+          "0-14 Tahun": 26000,
+          "15-24 Tahun": 14000,
+          "25-44 Tahun": 15000,
+          "45-64 Tahun": 11000,
+          "65+ Tahun": 6000
         },
         "pendidikan": {
-          "Tidak/Belum Sekolah": 10700,
-          "SD/Sederajat": 14600,
-          "SMP/Sederajat": 27100,
-          "SMA/Sederajat": 20500,
-          "Diploma (D1-D3)": 3400,
-          "Sarjana/Pascasarjana (S1-S3)": 7300
+          "Tidak/Belum Sekolah": 8000,
+          "SD/Sederajat": 10000,
+          "SMP/Sederajat": 11000,
+          "SMA/Sederajat": 14000,
+          "Diploma (D1-D3)": 6000,
+          "Sarjana/Pascasarjana (S1-S3)": 23000
         },
         "gender": {
-          "Laki-laki": 42636,
-          "Perempuan": 40964
+          "Laki-laki": 31000,
+          "Perempuan": 41000
         },
         "agama": {
-          "Islam": 30200,
-          "Kristen": 10700,
-          "Katolik": 5800,
-          "Buddha": 2400,
-          "Hindu": 34000,
-          "Konghucu": 500
+          "Islam": 42000,
+          "Kristen": 11000,
+          "Katolik": 7000,
+          "Buddha": 4000,
+          "Hindu": 7000,
+          "Konghucu": 1000
         }
       }
     }

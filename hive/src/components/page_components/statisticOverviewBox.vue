@@ -14,12 +14,12 @@ const props = withDefaults (defineProps<{
 </script>
 
 <template>
-  <div id="container" class="">
+  <div id="container" class="flex w-full">
     <div id="content" class="flex flex-col items-center justify-center w-full">
-      <h1 class="text-blue-400 text-lg">{{ title }}</h1>
+      <h1 class="text-black md:text-lg">{{ title }}</h1>
       
-      <div id="the_numbers" class="px-8 py-3 bg-blue-500 w-full rounded-lg">
-        <p class="text-white text-2xl text-center">{{ value }} {{ unit }}</p>
+      <div id="the_numbers" class="px-8 py-3 bg-blue-800 outline-2 outline-white w-full rounded-lg">
+        <p class="text-white md:text-2xl text-center">{{ value }} {{ unit }}</p>
       </div>
     </div>
   </div>

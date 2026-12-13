@@ -12,6 +12,8 @@ import rawData from '@/data/demografiBalikpapan.json'
 
 const selectedYear = ref('2026')
 const selectedWilayah = ref('Seluruh Balikpapan')
+
+
 const kecamatanList = [
   'Balikpapan Utara',
   'Balikpapan Selatan',
@@ -32,7 +34,6 @@ const currentWilayahData = computed(() => {
   return dataTahun[selectedWilayah.value]
 })
 
-// BUAT GRAFIK HORIZONTAL
 const dataPendudukKecamatan = computed(() => {
   const dataTahun = (rawData.demografi as any)[selectedYear.value]
   return kecamatanList.map((nama) => ({
@@ -90,7 +91,7 @@ const dataPendudukKecamatan = computed(() => {
         </statisticOverviewBox>
       </section>
 
-      <section id="StatisticsOverview3" class="">
+      <section id="StatisticsOverview3" class="lg:col-span-1 md:col-span-full md:w-full">
         <statisticOverviewBox
         title="Luas Area (KM2)"
         :value= currentRingkasan.luasAreaKm2 
@@ -101,7 +102,7 @@ const dataPendudukKecamatan = computed(() => {
       <!-- STATISTICS OVERVIEW -->
 
       <!-- STATISTICS DETAIL -->
-      <h1 class="md:text-start md:text-xl text-center text-blue-600">
+      <h1 class="md:text-start md:text-xl md:col-span-full text-center text-blue-800">
         Menampilkan data: {{ selectedWilayah }} ({{ selectedYear }})
       </h1>
 
@@ -112,7 +113,7 @@ const dataPendudukKecamatan = computed(() => {
       >
         <!-- DATA USIA PENDUDUK  -->
         <!-- tambahin flex-1 buat nambah Jenis kelamin -->
-        <div id="usiaPenduduk" class="w-full flex-1">
+        <div id="usiaPenduduk" class="w-full flex-1 min-w-0">
           <UsiaPenduduk
           :usia-data="currentWilayahData.usia"
             :wilayah="selectedWilayah"
@@ -122,7 +123,7 @@ const dataPendudukKecamatan = computed(() => {
         <!-- DATA USIA PENDUDUK -->
 
         <!-- DATA JENIS KELAMIN -->
-        <div id="jenisKelamin" class="flex w-full flex-1">
+        <div id="jenisKelamin" class="flex w-full flex-1 min-w-0">
           <KelaminPenduduk
           :gender-data="currentWilayahData.gender"
             :wilayah="selectedWilayah"
@@ -140,7 +141,7 @@ const dataPendudukKecamatan = computed(() => {
         id="pendidikan_dan_agama"
         class="flex md:flex-row flex-col col-span-full gap-4 w-full"
       >
-        <div id="pendidikan" class="w-full flex flex-1">
+        <div id="pendidikan" class="w-full flex flex-1 min-w-0">
           <PendidikanPenduduk
             :pendidikan-data="currentWilayahData.pendidikan"
             :wilayah="selectedWilayah"
@@ -149,7 +150,7 @@ const dataPendudukKecamatan = computed(() => {
           ></PendidikanPenduduk>
         </div>
 
-        <div id="agama" class="w-full flex flex-1">
+        <div id="agama" class="w-full flex flex-1 min-w-0">
           <AgamaPenduduk
           :agama-data="currentWilayahData.agama"
             :wilayah="selectedWilayah"
@@ -162,7 +163,10 @@ const dataPendudukKecamatan = computed(() => {
       <section id="penduduk_balikpapan_tiap_kecamatan"
       class="flex md:flex-row flex-col col-span-full w-full"
       >
-      <pendudukKecamatan>
+      <pendudukKecamatan
+      :tahun="selectedYear"
+      :items="dataPendudukKecamatan"
+      >
         
       </pendudukKecamatan>
       </section>

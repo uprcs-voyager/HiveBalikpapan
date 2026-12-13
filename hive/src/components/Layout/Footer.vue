@@ -22,7 +22,7 @@ import vue_logo from '@/components/icons/logos/vue_logo.svg'
         </div>
 
         <div id="dev_contact">
-          <h2 class="text-sm text-white md:text-md cursor-pointer">Contact the developer at:</h2>
+          <h2 class="text-sm text-white md:text-md cursor-pointer">Hubungi developernya melalui:</h2>
            <!-- Email -->
   <p class="text-sm text-white md:text-md">
     <a href="mailto:greenglass0k@gmail.com"
@@ -46,7 +46,7 @@ import vue_logo from '@/components/icons/logos/vue_logo.svg'
 
       <!-- Techstack -->
       <div id="tech_stack" class="flex flex-col">
-        <h1 class="md:pb-2 text-xl text-white pb-3">Tech Stack</h1>
+        <h1 class="md:pb-2 text-xl text-white pb-3">Susunan Teknologi</h1>
 
         <div id="outer_wrapper" class="flex flex-col gap-4">
           <div id="vue" class="flex items-center gap-4">
@@ -69,7 +69,7 @@ import vue_logo from '@/components/icons/logos/vue_logo.svg'
 
       <!-- Data & Attribution -->
     <div class="flex flex-col items-start gap-2">
-        <h1 class="text-lg text-white">Data & Attribution</h1>
+        <h1 class="text-lg text-white">Data & Atribusi</h1>
         <a
           href="https://balikpapankota.bps.go.id"
           target="_blank"
@@ -99,12 +99,12 @@ import vue_logo from '@/components/icons/logos/vue_logo.svg'
 
       <!-- Navigation -->
       <div class="flex flex-col gap-2">
-        <h1 class="text-lg text-white">Navigate</h1>
+        <h1 class="text-lg text-white">Navigasi</h1>
         <RouterLink to="/home" class="text-md text-white hover:underline">Home</RouterLink>
-        <RouterLink to="/statistics" class="text-md text-white hover:underline">Statistics</RouterLink>
-        <RouterLink to="/comparison" class="text-md text-white hover:underline">Compare Statistics</RouterLink>
+        <RouterLink to="/statistics" class="text-md text-white hover:underline">Statistik</RouterLink>
+        <RouterLink to="/comparison" class="text-md text-white hover:underline">Perbandingan</RouterLink>
         <RouterLink to="/dataset" class="text-md text-white hover:underline">Dataset</RouterLink>
-        <RouterLink to="/about" class="text-md text-white hover:underline">About</RouterLink>
+        <RouterLink to="/map" class="text-md text-white hover:underline">Map</RouterLink>
       </div>
     </div>
   </footer>

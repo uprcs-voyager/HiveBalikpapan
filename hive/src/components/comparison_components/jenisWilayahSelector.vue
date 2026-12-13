@@ -62,14 +62,7 @@ watch(selectedWilayah, (wilayahBaru) => {
     title="Jenis Data Demografi"
     :items="Jenis"
     v-model="selectedJenisLabel"
-    >
-    </dropdownButton>
-
-
-
-
-      
-    >
+    />
       <dropdownButton
         title="Wilayah Data Demografi"
         :items="Wilayah"

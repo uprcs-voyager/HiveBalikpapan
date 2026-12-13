@@ -47,19 +47,25 @@ const selectItem = (item : string) => {
 
 <template>
 <div id="ItemSelector" class="relative w-full items-center justify-center">
-      <h1 v-if="title" class="lg:pb-2 text-black text-md font-medium text-center">
+      <h1 v-if="title" class="lg:pb-2 text-black text-md lg:text-lg font-medium text-center">
   {{ title }}
 </h1>
       <button
-        type="button"
+       type="button"
         @click="toggleDropdownButton"
-        class="flex gap-2 md:p-2 w-full items-center justify-center bg-blue-400 rounded-md p-1 text-white cursor-pointer"
+        class="flex gap-2 md:p-2 w-full items-center justify-center rounded-md p-1 text-white cursor-pointer transition-all duration-150 active:scale-[0.98] active:bg-blue-800"
+        :class="IsOpen
+          ? 'bg-blue-800 ring-2 ring-sky-300 font-semibold'
+          : 'bg-blue-500 hover:bg-blue-600'"
       >
-      <ChevronDown class="w-4 h-4 shrink-0"/>
+      <ChevronDown class="w-4 h-4 shrink-0 transition-transform duration-200" 
+      :class="{ 'rotate-180': IsOpen }"
+      />
         <span>{{ currentLabel }}</span>
       </button>
 
       <!-- Dropdown Data -->
+      
       <div
         v-if="IsOpen"
         class="absolute top-full w-full mt-1 z-20 max-h-48 overflow-y-auto bg-white border border-gray-400 rouded-md"
@@ -72,13 +78,15 @@ const selectItem = (item : string) => {
             class="flex  justify-between items-center px-2 py-2 text-md cursor-pointer transition-colors"
             :class="[
               item === currentLabel
-                ? 'bg-blue-100 text-blue-600 font-semibold'
-                : 'text-gray-700 hover:bg-blue-50 hover:text-blue-600',
+                ? 'bg-blue-600 text-white font-semibold'
+                : 'text-gray-700 hover:bg-blue-200 hover:text-blue-800',
             ]"
           >
             <span>{{ item }}</span>
           </li>
         </ul>
       </div>
+
+
     </div>
 </template>
