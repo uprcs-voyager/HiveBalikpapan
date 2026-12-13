@@ -126,7 +126,7 @@ function kirimKeWhatsApp() {
 <section class="col-span-full grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-12 md:gap-y-18 px-8 md:px-12 pt-6 ">
 
       <NavigationCard
-      to="/home"
+      to="/map"
       top-title="Melihat Peta Balikpapan dengan overlay data demografi"
       :image-src="map_img"
       overlay-text="pergi ke halaman Peta"
