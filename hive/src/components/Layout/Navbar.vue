@@ -4,6 +4,16 @@ import Button from '@/components/buttons/navbarButton.vue'
 import { useRoute } from 'vue-router'
 import { ref } from 'vue'
 
+import { HelpCircle } from 'lucide-vue-next'
+import { useOnboarding } from '@/composable/useOnboarding'
+
+const { openGuide } = useOnboarding()
+
+const handleOpenGuide = () => {
+  isOpen.value = false
+  openGuide()
+}
+
 const links = [
   { name: 'Home', link: '/home' },
   { name: 'Peta', link: '/map' },
@@ -58,12 +68,12 @@ const toggleMenu = () => {
     </div>
 
     <nav class="">
-      <ul
-        class="flex flex-col items-start lg:flex-row lg:items-center gap-8 lg:mr-12 pt-8 lg:pt-0 lg:px-0 px-3 lg:pb-0 pb-10 lg:static absolute bg-blue-700 lg:w-auto lg:bg-transparent w-64 right-0 h-screen lg:h-auto z-50 transition-all duration-300 ease-in lg:z-auto"
+     <ul
+        class="flex flex-col items-start lg:flex-row lg:items-center gap-8 lg:mr-12 pt-8 lg:pt-0 lg:px-0 px-3 lg:pb-0 pb-10 lg:static fixed bg-blue-700 lg:w-auto lg:bg-transparent w-64 right-0 h-screen lg:h-auto z-50 transition-all duration-300 ease-in lg:z-auto"
         :class="[
           isOpen
-            ? 'translate-x-0 top-full'
-            : 'translate-x-full top-full lg:translate-x-0',
+            ? 'translate-x-0 top-16'
+            : 'translate-x-full top-16 invisible pointer-events-none lg:translate-x-0 lg:visible lg:pointer-events-auto',
         ]"
       >
         <li class="" v-for="link in links" :key="link.name">
@@ -81,6 +91,16 @@ route.path === link.link
   
     {{ link.name }}
   </RouterLink>
+        </li>
+        <li>
+          <button
+            type="button"
+            @click="handleOpenGuide"
+            class="flex items-center gap-2 text-xl transition-all duration-200 px-4 py-2 rounded-lg border border-white/50 text-white hover:bg-white/20 active:bg-blue-950 cursor-pointer"
+          >
+            <HelpCircle class="w-5 h-5" />
+            <span>Panduan</span>
+          </button>
         </li>
       </ul>
     </nav>

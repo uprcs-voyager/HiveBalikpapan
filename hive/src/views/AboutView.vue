@@ -19,6 +19,10 @@ import DemografiCard from '@/components/about_components/demografi_card.vue'
 
 import NavigationCard from '@/components/about_components/feature_card.vue'
 
+import { useOnboarding } from '@/composable/useOnboarding'
+
+const { openGuide } = useOnboarding()
+
 
 // contant the developer 
 const DEVELOPER_WA_NUMBER = '6287793114905'
@@ -77,6 +81,15 @@ function kirimKeWhatsApp() {
                 dan kurangnya visualisasi data.
             </p>
           </div>
+        </section>
+
+        <!-- TOMBOL PANDUAN PENGGUNAAN -->
+        <section class="col-span-full flex justify-center px-8 md:px-12 pt-2">
+          <blueButton
+            title="Lihat Panduan Penggunaan Website"
+            class="px-6 py-2.5 shadow-md"
+            @click="openGuide"
+          />
         </section>
 
         <!-- SECOND PART -->
