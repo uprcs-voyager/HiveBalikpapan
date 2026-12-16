@@ -1,0 +1,513 @@
+<mxfile host="app.diagrams.net" modified="2026-12-17T00:20:00.000Z" agent="Antigravity" version="24.7.17" pages="6">
+  <!-- ===================================================================== -->
+  <!-- PAGE 1: ALUR UTAMA WEBSITE (OVERVIEW)                                 -->
+  <!-- ===================================================================== -->
+  <diagram id="overview-flow" name="1. Alur Utama Website">
+    <mxGraphModel dx="1300" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title -->
+        <mxCell id="ov_title" value="Task Flow Utama Website HiveBalikpapan" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1;fontColor=#1e3a8a;" vertex="1" parent="1">
+          <mxGeometry x="345" y="20" width="480" height="35" as="geometry" />
+        </mxCell>
+
+        <!-- Start -->
+        <mxCell id="ov_start" value="Mulai&#xa;Buka Website HiveBalikpapan (/home)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#1e3a8a;strokeColor=#1e3a8a;fontColor=#ffffff;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="445" y="70" width="280" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Decision: Lihat Panduan -->
+        <mxCell id="ov_dec_guide" value="Buka Panduan&#xa;Penggunaan?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;fontColor=#92400e;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="510" y="155" width="150" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Action: Baca Panduan -->
+        <mxCell id="ov_guide" value="Baca Modal Panduan&#xa;(5 Slide Pengenalan Fitur)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f0f9ff;strokeColor=#0284c7;fontColor=#0c4a6e;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="760" y="167" width="210" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- Action: Pilih Menu -->
+        <mxCell id="ov_choose" value="Pilih Tugas / Fitur Utama&#xa;(via Navbar atau Kartu Fitur di Home)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#1e3a8a;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="445" y="275" width="280" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- 5 Branches -->
+        <mxCell id="ov_map" value="1. Peta (/map)&#xa;Eksplorasi peta interaktif&#xa;&amp; filter kategori/tahun/area" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#1e3a8a;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="390" width="195" height="80" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ov_stat" value="2. Statistik (/statistics)&#xa;Lihat kartu ringkasan &amp; 5 grafik&#xa;demografi per tahun/wilayah" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#1e3a8a;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="260" y="390" width="200" height="80" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ov_comp" value="3. Perbandingan (/comparison)&#xa;Bandingkan 1 jenis data antar&#xa;2 tahun &amp; lihat tabel selisih" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#1e3a8a;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="485" y="390" width="200" height="80" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ov_data" value="4. Data (/dataset)&#xa;Filter tahun &amp; unduh berkas&#xa;dataset demografi (PDF)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#1e3a8a;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="710" y="390" width="200" height="80" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ov_contact" value="5. Hubungi Developer (/home)&#xa;Isi formulir masukan &amp;&#xa;kirim via WhatsApp" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#1e3a8a;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="935" y="390" width="195" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Result / Info Obtained -->
+        <mxCell id="ov_result" value="Pengguna Memperoleh Informasi / Visualisasi / Berkas Demografi" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f0f9ff;strokeColor=#0284c7;fontColor=#0c4a6e;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="385" y="520" width="400" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Decision: Eksplorasi Lain -->
+        <mxCell id="ov_dec_more" value="Ingin Eksplorasi&#xa;Fitur Lain?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;fontColor=#92400e;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="510" y="605" width="150" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- End -->
+        <mxCell id="ov_end" value="Selesai" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#1e3a8a;strokeColor=#1e3a8a;fontColor=#ffffff;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="515" y="725" width="140" height="45" as="geometry" />
+        </mxCell>
+
+        <!-- Legend -->
+        <mxCell id="ov_leg_box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cbd5e1;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="610" width="320" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="ov_leg_t" value="Keterangan Simbol" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontStyle=1;fontSize=11;fontColor=#334155;" vertex="1" parent="1">
+          <mxGeometry x="55" y="618" width="150" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="ov_leg_1" value="Mulai / Selesai" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#1e3a8a;strokeColor=#1e3a8a;fontColor=#ffffff;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="55" y="645" width="120" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ov_leg_2" value="Aksi Pengguna" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#1e3a8a;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="55" y="680" width="120" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ov_leg_3" value="Respons Sistem" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f0f9ff;strokeColor=#0284c7;fontColor=#0c4a6e;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="55" y="715" width="120" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="ov_leg_4" value="Keputusan" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;fontColor=#92400e;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="215" y="662" width="110" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- Edges -->
+        <mxCell id="ov_e1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="ov_start" target="ov_dec_guide">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov_e2" value="Ya" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="ov_dec_guide" target="ov_guide">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov_e3" value="Tutup / Selesai" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" edge="1" parent="1" source="ov_guide" target="ov_choose">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov_e4" value="Tidak" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="ov_dec_guide" target="ov_choose">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Branch Edges Down -->
+        <mxCell id="ov_eb1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="ov_choose" target="ov_map">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="585" y="360" /><mxPoint x="137" y="360" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ov_eb2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="ov_choose" target="ov_stat">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="585" y="360" /><mxPoint x="360" y="360" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ov_eb3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="ov_choose" target="ov_comp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov_eb4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="ov_choose" target="ov_data">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="585" y="360" /><mxPoint x="810" y="360" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ov_eb5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="ov_choose" target="ov_contact">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="585" y="360" /><mxPoint x="1032" y="360" /></Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Branch Merge Edges -->
+        <mxCell id="ov_em1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="ov_map" target="ov_result">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="137" y="495" /><mxPoint x="585" y="495" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ov_em2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="ov_stat" target="ov_result">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="360" y="495" /><mxPoint x="585" y="495" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ov_em3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="ov_comp" target="ov_result">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov_em4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="ov_data" target="ov_result">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="810" y="495" /><mxPoint x="585" y="495" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ov_em5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="ov_contact" target="ov_result">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="1032" y="495" /><mxPoint x="585" y="495" /></Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Result to Decision to End / Loop -->
+        <mxCell id="ov_er1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="ov_result" target="ov_dec_more">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov_er2" value="Tidak" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="ov_dec_more" target="ov_end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov_er3" value="Ya (Kembali ke Menu)" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;exitX=1;exitY=0.5;entryX=1;entryY=0.25;" edge="1" parent="1" source="ov_dec_more" target="ov_choose">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1150" y="645" />
+              <mxPoint x="1150" y="289" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <!-- ===================================================================== -->
+  <!-- PAGE 2: TASK FLOW EKSPLORASI PETA DEMOGRAFI (/map)                    -->
+  <!-- ===================================================================== -->
+  <diagram id="map-flow" name="2. Eksplorasi Peta">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="m_title" value="Task Flow: Eksplorasi Peta Demografi Interaktif (/map)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontStyle=1;fontColor=#1e3a8a;" vertex="1" parent="1">
+          <mxGeometry x="163" y="25" width="500" height="35" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_start" value="Mulai&#xa;Buka Halaman Peta (Navbar / Kartu Fitur)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#1e3a8a;strokeColor=#1e3a8a;fontColor=#ffffff;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="263" y="80" width="300" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_default" value="Sistem Menampilkan Peta Default&#xa;(Jumlah Penduduk, Tahun 2026, Seluruh Balikpapan)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f0f9ff;strokeColor=#0284c7;fontColor=#0c4a6e;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="243" y="165" width="340" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_cat" value="Pilih Jenis Data Demografi pada Sidebar Kiri&#xa;(Jumlah, Usia, Pendidikan, Gender, atau Agama)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#1e3a8a;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="243" y="255" width="340" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_year" value="Pilih Tahun Data Demografi (2025 / 2026)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#1e3a8a;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="243" y="345" width="340" height="45" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_area" value="Pilih Area / Kecamatan&#xa;(via Dropdown Area atau Klik Langsung Wilayah di Peta)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#1e3a8a;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="243" y="425" width="340" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_update" value="Sistem Memperbarui Warna Overlay Peta, Legenda,&#xa;Label Nilai Wilayah, &amp; Sidebar Kanan Ringkasan&#xa;(Luas Area, Total Penduduk, Kepadatan)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f0f9ff;strokeColor=#0284c7;fontColor=#0c4a6e;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="233" y="515" width="360" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_dec_filter" value="Ingin Ubah Filter&#xa;atau Cek Wilayah Lain?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;fontColor=#92400e;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="323" y="620" width="180" height="85" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_dec_stat" value="Ingin Lihat Statistik&#xa;Lebih Lengkap?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;fontColor=#92400e;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="323" y="745" width="180" height="85" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_goto_stat" value="Klik Tombol &quot;Lihat Statistik Lengkap&quot;&#xa;(Beralih ke Halaman /statistics)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#1e3a8a;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="565" y="760" width="225" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="m_end" value="Selesai" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#1e3a8a;strokeColor=#1e3a8a;fontColor=#ffffff;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="343" y="880" width="140" height="45" as="geometry" />
+        </mxCell>
+
+        <!-- Edges -->
+        <mxCell id="m_e1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="m_start" target="m_default"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="m_e2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="m_default" target="m_cat"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="m_e3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="m_cat" target="m_year"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="m_e4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="m_year" target="m_area"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="m_e5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="m_area" target="m_update"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="m_e6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="m_update" target="m_dec_filter"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="m_e7" value="Ya" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="m_dec_filter" target="m_cat">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="160" y="662" /><mxPoint x="160" y="282" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m_e8" value="Tidak" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="m_dec_filter" target="m_dec_stat"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="m_e9" value="Ya" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="m_dec_stat" target="m_goto_stat"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="m_e10" value="Tidak" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="m_dec_stat" target="m_end"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="m_e11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=1;entryY=0.5;" edge="1" parent="1" source="m_goto_stat" target="m_end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <!-- ===================================================================== -->
+  <!-- PAGE 3: TASK FLOW STATISTIK DEMOGRAFI (/statistics)                   -->
+  <!-- ===================================================================== -->
+  <diagram id="statistics-flow" name="3. Analisis Statistik">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="s_title" value="Task Flow: Analisis Statistik Demografi (/statistics)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontStyle=1;fontColor=#1e3a8a;" vertex="1" parent="1">
+          <mxGeometry x="163" y="25" width="500" height="35" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s_start" value="Mulai&#xa;Buka Halaman Statistik (Navbar / Home / Peta)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#1e3a8a;strokeColor=#1e3a8a;fontColor=#ffffff;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="248" y="85" width="330" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s_default" value="Sistem Menampilkan Statistik Default&#xa;(Tahun 2026, Wilayah Seluruh Balikpapan)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f0f9ff;strokeColor=#0284c7;fontColor=#0c4a6e;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="248" y="175" width="330" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s_filter" value="Pilih Tahun &amp; Wilayah (Kecamatan / Seluruh Kota)&#xa;pada Panel Filter Bagian Atas" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#1e3a8a;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="248" y="270" width="330" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s_overview" value="Sistem Memperbarui 3 Kartu Ringkasan Utama&#xa;(Total Penduduk, Kepadatan Penduduk/km², Luas Area)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f0f9ff;strokeColor=#0284c7;fontColor=#0c4a6e;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="233" y="365" width="360" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s_charts" value="Pengguna Menelusuri 5 Visualisasi Grafik Demografi&#xa;(Usia, Jenis Kelamin, Pendidikan, Agama, &amp;&#xa;Distribusi Penduduk per Kecamatan)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#1e3a8a;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="233" y="460" width="360" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s_dec" value="Ingin Melihat Tahun&#xa;atau Wilayah Lain?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;fontColor=#92400e;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="323" y="575" width="180" height="85" as="geometry" />
+        </mxCell>
+
+        <mxCell id="s_end" value="Selesai" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#1e3a8a;strokeColor=#1e3a8a;fontColor=#ffffff;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="343" y="705" width="140" height="45" as="geometry" />
+        </mxCell>
+
+        <!-- Edges -->
+        <mxCell id="s_e1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="s_start" target="s_default"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="s_e2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="s_default" target="s_filter"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="s_e3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="s_filter" target="s_overview"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="s_e4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="s_overview" target="s_charts"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="s_e5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="s_charts" target="s_dec"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="s_e6" value="Ya" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="s_dec" target="s_filter">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points"><mxPoint x="160" y="617" /><mxPoint x="160" y="297" /></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s_e7" value="Tidak" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="s_dec" target="s_end"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <!-- ===================================================================== -->
+  <!-- PAGE 4: TASK FLOW PERBANDINGAN DATA ANTAR-TAHUN (/comparison)         -->
+  <!-- ===================================================================== -->
+  <diagram id="comparison-flow" name="4. Perbandingan Data">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="c_title" value="Task Flow: Perbandingan Data Antar-Tahun (/comparison)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontStyle=1;fontColor=#1e3a8a;" vertex="1" parent="1">
+          <mxGeometry x="150" y="25" width="527" height="35" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c_start" value="Mulai&#xa;Buka Halaman Perbandingan (Navbar / Home)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#1e3a8a;strokeColor=#1e3a8a;fontColor=#ffffff;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="253" y="80" width="320" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c_jenis" value="Pilih Jenis Data Demografi&#xa;(Usia, Jumlah, Pendidikan, Gender, atau Agama)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#1e3a8a;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="248" y="165" width="330" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c_dec_jml" value="Jenis Data =&#xa;&quot;Jumlah Penduduk&quot;?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;fontColor=#92400e;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="323" y="255" width="180" height="85" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c_auto_all" value="Filter Wilayah Otomatis Nonaktif&#xa;(Menampilkan Seluruh Kecamatan)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f0f9ff;strokeColor=#0284c7;fontColor=#0c4a6e;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="120" y="375" width="240" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c_pick_wil" value="Pilih Wilayah / Kecamatan&#xa;yang Ingin Dibandingkan" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#1e3a8a;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="470" y="375" width="240" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c_years" value="Pilih Tahun pada Kelompok Data A&#xa;dan Tahun pada Kelompok Data B (mis. 2025 vs 2026)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#1e3a8a;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="233" y="470" width="360" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c_render" value="Sistem Menampilkan Grafik Berdampingan (Data A &amp; B)&#xa;serta Tabel &quot;Rincian Selisih&quot; (Jiwa atau %)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f0f9ff;strokeColor=#0284c7;fontColor=#0c4a6e;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="233" y="560" width="360" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c_analyze" value="Pengguna Mengevaluasi Perubahan &amp; Selisih Data" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#1e3a8a;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="248" y="650" width="330" height="45" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c_dec_more" value="Bandingkan Kategori&#xa;atau Tahun Lain?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;fontColor=#92400e;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="323" y="730" width="180" height="85" as="geometry" />
+        </mxCell>
+
+        <mxCell id="c_end" value="Selesai" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#1e3a8a;strokeColor=#1e3a8a;fontColor=#ffffff;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="343" y="855" width="140" height="45" as="geometry" />
+        </mxCell>
+
+        <!-- Edges -->
+        <mxCell id="c_e1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="c_start" target="c_jenis"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="c_e2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="c_jenis" target="c_dec_jml"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="c_e3" value="Ya" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;exitX=0;exitY=0.5;entryX=0.5;entryY=0;" edge="1" parent="1" source="c_dec_jml" target="c_auto_all"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="c_e4" value="Tidak" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;exitX=1;exitY=0.5;entryX=0.5;entryY=0;" edge="1" parent="1" source="c_dec_jml" target="c_pick_wil"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="c_e5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="c_auto_all" target="c_years">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="240" y="450" /><mxPoint x="413" y="450" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="c_e6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="c_pick_wil" target="c_years">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="590" y="450" /><mxPoint x="413" y="450" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="c_e7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="c_years" target="c_render"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="c_e8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="c_render" target="c_analyze"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="c_e9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="c_analyze" target="c_dec_more"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="c_e10" value="Ya" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="c_dec_more" target="c_jenis">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="70" y="772" /><mxPoint x="70" y="192" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="c_e11" value="Tidak" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="c_dec_more" target="c_end"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <!-- ===================================================================== -->
+  <!-- PAGE 5: TASK FLOW UNDUH DATASET DEMOGRAFI (/dataset)                  -->
+  <!-- ===================================================================== -->
+  <diagram id="dataset-flow" name="5. Unduh Dataset">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="d_title" value="Task Flow: Unduh Dataset Demografi (/dataset)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontStyle=1;fontColor=#1e3a8a;" vertex="1" parent="1">
+          <mxGeometry x="163" y="25" width="500" height="35" as="geometry" />
+        </mxCell>
+
+        <mxCell id="d_start" value="Mulai&#xa;Buka Halaman Data / Dataset (Navbar / Home)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#1e3a8a;strokeColor=#1e3a8a;fontColor=#ffffff;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="248" y="80" width="330" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="d_year" value="Pilih Tahun Dataset pada Dropdown Kanan Atas" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#1e3a8a;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="248" y="165" width="330" height="45" as="geometry" />
+        </mxCell>
+
+        <mxCell id="d_table" value="Sistem Memfilter Daftar Berkas PDF pada Tabel&#xa;(Pengguna Dapat Mengurutkan Kolom &amp; Menggeser Tabel)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f0f9ff;strokeColor=#0284c7;fontColor=#0c4a6e;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="228" y="245" width="370" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="d_dec_mode" value="Pilih Mode&#xa;Pengunduhan?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;fontColor=#92400e;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="323" y="335" width="180" height="85" as="geometry" />
+        </mxCell>
+
+        <mxCell id="d_single" value="Klik Tombol &quot;Download&quot;&#xa;pada Baris Berkas Tertentu" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#1e3a8a;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="100" y="460" width="220" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="d_all" value="Klik Tombol &quot;Download Semua Data&quot;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#1e3a8a;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="500" y="460" width="230" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="d_confirm" value="Modal Konfirmasi:&#xa;Yakin Unduh Semua?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;fontColor=#92400e;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="525" y="555" width="180" height="85" as="geometry" />
+        </mxCell>
+
+        <mxCell id="d_thanks" value="Sistem Menampilkan Modal &quot;Berhasil&quot;&#xa;(Ucapan Terima Kasih)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f0f9ff;strokeColor=#0284c7;fontColor=#0c4a6e;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="263" y="685" width="300" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="d_close" value="Klik Tombol &quot;Tutup&quot;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#1e3a8a;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="313" y="775" width="200" height="45" as="geometry" />
+        </mxCell>
+
+        <mxCell id="d_end" value="Selesai" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#1e3a8a;strokeColor=#1e3a8a;fontColor=#ffffff;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="343" y="855" width="140" height="45" as="geometry" />
+        </mxCell>
+
+        <!-- Edges -->
+        <mxCell id="d_e1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="d_start" target="d_year"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="d_e2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="d_year" target="d_table"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="d_e3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="d_table" target="d_dec_mode"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="d_e4" value="Satu Berkas" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;exitX=0;exitY=0.5;entryX=0.5;entryY=0;" edge="1" parent="1" source="d_dec_mode" target="d_single"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="d_e5" value="Semua Data" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;exitX=1;exitY=0.5;entryX=0.5;entryY=0;" edge="1" parent="1" source="d_dec_mode" target="d_all"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="d_e6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="d_all" target="d_confirm"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="d_e7" value="Batal" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="d_confirm" target="d_table">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="765" y="597" /><mxPoint x="765" y="272" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="d_e8" value="Ya, Download" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;exitX=0.5;exitY=1;entryX=0.75;entryY=0;" edge="1" parent="1" source="d_confirm" target="d_thanks"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="d_e9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;exitX=0.5;exitY=1;entryX=0.25;entryY=0;" edge="1" parent="1" source="d_single" target="d_thanks"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="d_e10" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="d_thanks" target="d_close"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="d_e11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="d_close" target="d_end"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <!-- ===================================================================== -->
+  <!-- PAGE 6: TASK FLOW HUBUNGI DEVELOPER (/home)                           -->
+  <!-- ===================================================================== -->
+  <diagram id="contact-flow" name="6. Hubungi Developer">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="h_title" value="Task Flow: Hubungi Developer (/home)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=16;fontStyle=1;fontColor=#1e3a8a;" vertex="1" parent="1">
+          <mxGeometry x="163" y="25" width="500" height="35" as="geometry" />
+        </mxCell>
+
+        <mxCell id="h_start" value="Mulai&#xa;Buka Halaman Home (/home)" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#1e3a8a;strokeColor=#1e3a8a;fontColor=#ffffff;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="273" y="80" width="280" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="h_scroll" value="Gulir ke Bagian Formulir &quot;Hubungi Developer&quot;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#1e3a8a;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="248" y="165" width="330" height="45" as="geometry" />
+        </mxCell>
+
+        <mxCell id="h_fill" value="Isi Nama Anda dan Pesan Masukan&#xa;lalu Klik Tombol &quot;Kirim Pesan&quot;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#1e3a8a;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="248" y="245" width="330" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="h_dec_valid" value="Nama &amp; Pesan&#xa;Sudah Terisi?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;fontColor=#92400e;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="323" y="335" width="180" height="85" as="geometry" />
+        </mxCell>
+
+        <mxCell id="h_alert" value="Sistem Menampilkan Peringatan:&#xa;&quot;Nama dan pesan harus diisi&quot;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#fee2e2;strokeColor=#dc2626;fontColor=#991b1b;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="565" y="350" width="220" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="h_dec_conf" value="Modal Konfirmasi:&#xa;Yakin Kirim Pesan?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;fontColor=#92400e;fontStyle=1;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="323" y="460" width="180" height="85" as="geometry" />
+        </mxCell>
+
+        <mxCell id="h_wa" value="Sistem Membuka WhatsApp (wa.me)&#xa;dengan Format Pesan Otomatis &amp; Mengosongkan Form" style="rounded=1;whiteSpace=wrap;html=1;arcSize=12;fillColor=#f0f9ff;strokeColor=#0284c7;fontColor=#0c4a6e;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="233" y="585" width="360" height="55" as="geometry" />
+        </mxCell>
+
+        <mxCell id="h_end" value="Selesai" style="rounded=1;whiteSpace=wrap;html=1;arcSize=50;fillColor=#1e3a8a;strokeColor=#1e3a8a;fontColor=#ffffff;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="343" y="680" width="140" height="45" as="geometry" />
+        </mxCell>
+
+        <!-- Edges -->
+        <mxCell id="h_e1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="h_start" target="h_scroll"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="h_e2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="h_scroll" target="h_fill"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="h_e3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="h_fill" target="h_dec_valid"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="h_e4" value="Tidak" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="h_dec_valid" target="h_alert"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="h_e5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;exitX=0.5;exitY=0;entryX=1;entryY=0.5;" edge="1" parent="1" source="h_alert" target="h_fill"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="h_e6" value="Ya" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="h_dec_valid" target="h_dec_conf"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="h_e7" value="Batal" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="h_dec_conf" target="h_fill">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="160" y="502" /><mxPoint x="160" y="272" /></Array></mxGeometry>
+        </mxCell>
+        <mxCell id="h_e8" value="Ya, Kirim" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="h_dec_conf" target="h_wa"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="h_e9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#334155;strokeWidth=1.5;" edge="1" parent="1" source="h_wa" target="h_end"><mxGeometry relative="1" as="geometry" /></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
